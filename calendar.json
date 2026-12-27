@@ -3,8 +3,8 @@
 "plen": "2026-12-26T15:24+02:00",
 "comisii": "2026-12-26T15:24+02:00",
 "termene": "2026-12-26T15:24+02:00",
-"pareri": "2026-12-26T15:24+02:00",
-"senat": "2026-12-26T15:24+02:00"
+"pareri": "2026-12-27T13:21+02:00",
+"senat": "2026-12-27T13:21+02:00"
 },
 "plen": {
 "zile": [
@@ -1039,20 +1039,6 @@
 }
 ],
 "pareri": [
-{
-"nr": "B667/2026",
-"t": "Se completează art.27 din Legea fondului funciar nr.18/1991",
-"o": "Propunere legislativă pentru completarea art.27 din Legea fondului funciar nr.18/1991",
-"data": "2026-12-26",
-"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28107&pos=0&NR=b667&AN=2026"
-},
-{
-"nr": "B668/2026",
-"t": "Se modifică art.220 din Legea învățământului preuniversitar nr.198/2023",
-"o": "Propunere legislativă pentru modificarea și completarea art.220 din Legea învățământului preuniversitar nr.198/2023",
-"data": "2026-12-26",
-"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28106&pos=0&NR=b668&AN=2026"
-},
 {
 "nr": "B673/2026",
 "t": "Se modifică Ordonanța 42/2004 privind organizarea activității sanitar-veterinare și pentru siguranța alimentelor",
