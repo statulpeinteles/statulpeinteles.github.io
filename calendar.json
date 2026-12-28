@@ -1,10 +1,10 @@
 {
 "la": {
-"plen": "2026-12-28T02:27+02:00",
-"comisii": "2026-12-28T02:27+02:00",
-"termene": "2026-12-28T02:27+02:00",
-"pareri": "2026-12-28T15:29+02:00",
-"senat": "2026-12-28T15:29+02:00"
+"plen": "2026-12-28T22:51+02:00",
+"comisii": "2026-12-28T22:51+02:00",
+"termene": "2026-12-28T22:51+02:00",
+"pareri": "2026-12-28T22:51+02:00",
+"senat": "2026-12-28T22:51+02:00"
 },
 "plen": {
 "zile": [
@@ -12,9 +12,149 @@
 "2026-12-29"
 ],
 "cand": "28 - 29 decembrie 2026",
-"aprobata": "2026-12-22",
+"aprobata": "2026-12-28",
 "url": "https://www.cdep.ro/ords/pls/caseta/ecaseta2015.OrdineZi",
 "puncte": [
+{
+"nr": "-",
+"t": "Informare privind distribuirea unor documente la casetele deputaților, potrivit prevederilor art.94 din Regulamentul Camerei Deputaților",
+"o": "Informare privind distribuirea unor documente la casetele deputaților, potrivit prevederilor art.94 din Regulamentul Camerei Deputaților.",
+"u": "",
+"final": false,
+"rezerva": false,
+"urgenta": false,
+"org": false
+},
+{
+"nr": "Pl-x 102/2026",
+"t": "Se modifică Legea serviciilor comunitare de utilități publice nr.51/2006, a Legii serviciului de salubrizare a localităților nr.101/2006 și a Legii serviciului de alimentare cu apă și de canalizare nr.241/2006",
+"o": "Proiectul de Lege pentru modificarea și completarea Legii serviciilor comunitare de utilități publice nr.51/2006, a Legii serviciului de salubrizare a localităților nr.101/2006 și a Legii serviciului de alimentare cu apă și de canalizare nr.241/2006",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23011",
+"final": true,
+"rezerva": false,
+"urgenta": false,
+"org": false
+},
+{
+"nr": "Pl-x 682/2026",
+"t": "Transparența salarială și consolidarea aplicării principiului egalității de remunerare între femei și bărbați pentru o muncă egală sau o muncă de valoare egală, precum și pentru modificarea și completarea unor acte normative",
+"o": "Propunerea legislativă privind transparența salarială și consolidarea aplicării principiului egalității de remunerare între femei și bărbați pentru o muncă egală sau o muncă de valoare egală, precum și pentru modificarea și completarea unor acte normative",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23598",
+"final": true,
+"rezerva": false,
+"urgenta": false,
+"org": true
+},
+{
+"nr": "Pl-x 717/2026",
+"t": "Se modifică art.13 din Ordonanța de urgență a Guvernului nr.49/2019 privind activitățile de transport alternativ cu autoturism și conducător auto",
+"o": "Proiectul de Lege pentru modificarea art.13 din Ordonanța de urgență a Guvernului nr.49/2019 privind activitățile de transport alternativ cu autoturism și conducător auto",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23626",
+"final": true,
+"rezerva": false,
+"urgenta": false,
+"org": false
+},
+{
+"nr": "Pl-x 125/2026",
+"t": "Se modifică Ordonanța 33/2004 privind înființarea, organizarea și funcționarea Agenției Române de Salvare a Vieții Omenești pe Mare - ARSVOM",
+"o": "Proiectul de Lege pentru modificarea Ordonanței Guvernului nr.33/2004 privind înființarea, organizarea și funcționarea Agenției Române de Salvare a Vieții Omenești pe Mare - ARSVOM",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23016",
+"final": true,
+"rezerva": false,
+"urgenta": false,
+"org": false
+},
+{
+"nr": "Pl-x 804/2026",
+"t": "Se modifică Ordonanța de urgență 60/2019 privind reglementarea unor măsuri pentru stingerea unor obligații fiscale și bugetare, precum și unele măsuri referitoare la obligațiile de plată aferente împrumuturilor din venituri din privatizare și împrumuturilor contractate de statul român de la instituții de credit și subîmprumutate operatorilor economici",
+"o": "Propunerea legislativă pentru modificarea și completarea Ordonanței de urgență a Guvernului nr.60/2019 privind reglementarea unor măsuri pentru stingerea unor obligații fiscale și bugetare, precum și unele măsuri referitoare la obligațiile de plată aferente împrumuturilor din venituri din privatizare și împrumuturilor contractate de statul român de la instituții de credit și subîmprumutate operatorilor economici",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23715",
+"final": true,
+"rezerva": true,
+"urgenta": false,
+"org": false
+},
+{
+"nr": "Pl-x 318/2025",
+"t": "Ordonanța de urgență 38/2025: modificarea și completarea Legii nr.165/2013 privind măsurile pentru finalizarea procesului de restituire, în natură sau prin echivalent, a imobilelor preluate în mod abuziv în perioada regimului comunist în România",
+"o": "Proiectul de Lege privind aprobarea Ordonanței de urgență a Guvernului nr.38/2025 pentru modificarea și completarea Legii nr.165/2013 privind măsurile pentru finalizarea procesului de restituire, în natură sau prin echivalent, a imobilelor preluate în mod abuziv în perioada regimului comunist în România",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=22590",
+"final": true,
+"rezerva": false,
+"urgenta": true,
+"org": true
+},
+{
+"nr": "Pl-x 467/2026",
+"t": "Stabilirea unor măsuri de punere în aplicare a Regulamentului (UE) 2023/1543 al Parlamentului European și al Consiliului din 12 iulie 2023 privind ordinele europene de divulgare a probelor electronice și ordinele europene de păstrare a probelor electronice în cadrul procedurilor penale și pentru executarea pedepselor privative de libertate în urma unor proceduri penale",
+"o": "Proiectul de Lege pentru stabilirea unor măsuri de punere în aplicare a Regulamentului (UE) 2023/1543 al Parlamentului European și al Consiliului din 12 iulie 2023 privind ordinele europene de divulgare a probelor electronice și ordinele europene de păstrare a probelor electronice în cadrul procedurilor penale și pentru executarea pedepselor privative de libertate în urma unor proceduri penale",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23338",
+"final": true,
+"rezerva": false,
+"urgenta": true,
+"org": false
+},
+{
+"nr": "Pl-x 329/2026",
+"t": "Ordonanța de urgență 17/2026: modificarea și completarea unor acte normative",
+"o": "Proiectul de Lege pentru aprobarea Ordonanței de urgență a Guvernului nr.17/2026 privind modificarea și completarea unor acte normative",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23214",
+"final": true,
+"rezerva": false,
+"urgenta": true,
+"org": true
+},
+{
+"nr": "Pl-x 544/2026",
+"t": "Se modifică Ordonanța de urgență 32/2012 privind organismele de plasament colectiv în valori mobiliare și societățile de administrare a investițiilor, precum și pentru modificarea și completarea Legii nr.297/2004 privind piața de capital, a Legii nr.74/2015 privind administratorii de fonduri de investiții alternative, precum și a Legii nr.243/2019 privind reglementarea fondurilor de investiții alternative și pentru modificarea și completarea unor acte normative",
+"o": "Proiectul de Lege pentru modificarea și completarea Ordonanței de urgență a Guvernului nr.32/2012 privind organismele de plasament colectiv în valori mobiliare și societățile de administrare a investițiilor, precum și pentru modificarea și completarea Legii nr.297/2004 privind piața de capital, a Legii nr.74/2015 privind administratorii de fonduri de investiții alternative, precum și a Legii nr.243/2019 privind reglementarea fondurilor de investiții alternative și pentru modificarea și completarea unor acte normative",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23428",
+"final": true,
+"rezerva": false,
+"urgenta": true,
+"org": true
+},
+{
+"nr": "Pl-x 568/2026",
+"t": "Se modifică Legea cetățeniei române nr.21/1991",
+"o": "Proiectul de Lege pentru modificarea Legii cetățeniei române nr.21/1991",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23481",
+"final": true,
+"rezerva": false,
+"urgenta": false,
+"org": false
+},
+{
+"nr": "Pl-x 221/2025",
+"t": "Se modifică Ordonanța de urgență 195/2002 privind circulația pe drumurile publice",
+"o": "Proiectul de Lege pentru modificarea și completarea Ordonanței de urgență a Guvernului nr.195/2002 privind circulația pe drumurile publice",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=22458",
+"final": true,
+"rezerva": false,
+"urgenta": false,
+"org": false
+},
+{
+"nr": "Pl-x 129/2026",
+"t": "Instituirea zilei de 29 decembrie ca Ziua Națională de Comemorare a Victimelor Legionarilor",
+"o": "Proiectul de Lege pentru instituirea zilei de 29 decembrie ca Ziua Națională de Comemorare a Victimelor Legionarilor",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=22817",
+"final": true,
+"rezerva": false,
+"urgenta": false,
+"org": false
+},
+{
+"nr": "Pl-x 691/2026",
+"t": "Se modifică Ordonanța de urgență 41/2016 privind stabilirea unor măsuri de simplificare la nivelul administrației publice centrale, administrației publice locale și al instituțiilor publice și pentru modificarea și completarea unor acte normative",
+"o": "Proiectul de Lege pentru modificarea și completarea Ordonanței de urgență a Guvernului nr.41/2016 privind stabilirea unor măsuri de simplificare la nivelul administrației publice centrale, administrației publice locale și al instituțiilor publice și pentru modificarea și completarea unor acte normative",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23308",
+"final": true,
+"rezerva": false,
+"urgenta": false,
+"org": false
+},
 {
 "nr": "Pl-x 786/2026",
 "t": "Se modifică Legea 169/2026 privind Codul amenajării teritoriului, urbanismului și construcțiilor",
@@ -346,16 +486,6 @@
 "org": false
 },
 {
-"nr": "Pl-x 318/2025",
-"t": "Ordonanța de urgență 38/2025: modificarea și completarea Legii nr.165/2013 privind măsurile pentru finalizarea procesului de restituire, în natură sau prin echivalent, a imobilelor preluate în mod abuziv în perioada regimului comunist în România",
-"o": "Proiectul de Lege privind aprobarea Ordonanței de urgență a Guvernului nr.38/2025 pentru modificarea și completarea Legii nr.165/2013 privind măsurile pentru finalizarea procesului de restituire, în natură sau prin echivalent, a imobilelor preluate în mod abuziv în perioada regimului comunist în România",
-"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=22590",
-"final": true,
-"rezerva": true,
-"urgenta": true,
-"org": true
-},
-{
 "nr": "Pl-x 216/2026",
 "t": "Se completează anexei nr.1 la Ordonanța de urgență a Guvernului nr.98/2010 privind identificarea, desemnarea și protecția infrastructurilor critice",
 "o": "Proiectul de Lege pentru completarea anexei nr.1 la Ordonanța de urgență a Guvernului nr.98/2010 privind identificarea, desemnarea și protecția infrastructurilor critice",
@@ -627,8 +757,8 @@
 },
 {
 "nr": "Pl-x 270/2025",
-"t": "Ordonanța de urgență 39/2025: asigurarea finanțării obiectivului de investiții \"Sediu nou pentru Spitalul de Urgență \"Prof. Dr. Dimitrie Gerota\"",
-"o": "Proiectul de Lege privind aprobarea Ordonanței de urgență a Guvernului nr.39/2025 pentru asigurarea finanțării obiectivului de investiții \"Sediu nou pentru Spitalul de Urgență \"Prof. Dr. Dimitrie Gerota\"",
+"t": "Ordonanța de urgență 39/2025: asigurarea finanțării obiectivului de investiții \"Sediu nou pentru Spitalul de Urgență @Prof. Dr. Dimitrie Gerota@",
+"o": "Proiectul de Lege privind aprobarea Ordonanței de urgență a Guvernului nr.39/2025 pentru asigurarea finanțării obiectivului de investiții \"Sediu nou pentru Spitalul de Urgență @Prof. Dr. Dimitrie Gerota@",
 "u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=22533",
 "final": true,
 "rezerva": false,
@@ -647,8 +777,8 @@
 },
 {
 "nr": "Pl-x 177/2026",
-"t": "Se modifică Legea 45/2009 privind organizarea și funcționarea Academiei de Științe Agricole și Silvice \"Gheorghe Ionescu-Șișești\" și a sistemului de cercetare-dezvoltare din domeniile agriculturii, silviculturii și industriei alimentare",
-"o": "Proiectul de Lege pentru modificarea și completarea Legii nr.45/2009 privind organizarea și funcționarea Academiei de Științe Agricole și Silvice \"Gheorghe Ionescu-Șișești\" și a sistemului de cercetare-dezvoltare din domeniile agriculturii, silviculturii și industriei alimentare",
+"t": "Se modifică Legea 45/2009 privind organizarea și funcționarea Academiei de Științe Agricole și Silvice @Gheorghe Ionescu-Șișești\" și a sistemului de cercetare-dezvoltare din domeniile agriculturii, silviculturii și industriei alimentare",
+"o": "Proiectul de Lege pentru modificarea și completarea Legii nr.45/2009 privind organizarea și funcționarea Academiei de Științe Agricole și Silvice @Gheorghe Ionescu-Șișești\" și a sistemului de cercetare-dezvoltare din domeniile agriculturii, silviculturii și industriei alimentare",
 "u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=22813",
 "final": true,
 "rezerva": false,
@@ -824,6 +954,21 @@
 "doc": "https://www.cdep.ro/ords/co/docs?F1535783971/Ord%20zi%2028-29.12.2026.pdf"
 },
 {
+"data": "2026-12-28",
+"c": "politică economică, reformă și privatizare",
+"doc": "https://www.cdep.ro/ords/co/docs?F1350758923/OZ%2028.12.2026.pdf"
+},
+{
+"data": "2026-12-28",
+"c": "învățământ",
+"doc": "https://www.cdep.ro/ords/co/docs?F1037431378/oz12_28_29.pdf"
+},
+{
+"data": "2026-12-28",
+"c": "cercetarea abuzurilor, corupției și pentru petiții",
+"doc": "https://www.cdep.ro/ords/co/docs?F2031793606/oz12,28.pdf"
+},
+{
 "data": "2026-12-29",
 "c": "cultură, arte și mijloace de informare în masă",
 "doc": ""
@@ -842,6 +987,26 @@
 "data": "2026-12-29",
 "c": "agricultură, silvicultură, industrie alimentară și servicii specifice",
 "doc": "https://www.cdep.ro/ords/co/docs?F1385621034/Ord%20zi%2028-29.12.2026.pdf"
+},
+{
+"data": "2026-12-29",
+"c": "tehnologia informației și comunicațiilor",
+"doc": "https://www.cdep.ro/ords/co/docs?F1499127857/Ordinea%20de%20zi%2029%20decembrie%202026.pdf"
+},
+{
+"data": "2026-12-29",
+"c": "transporturi și infrastructură",
+"doc": "https://www.cdep.ro/ords/co/docs?F88428245/Oz12282026.pdf"
+},
+{
+"data": "2026-12-29",
+"c": "sănătate și familie",
+"doc": "https://www.cdep.ro/ords/co/docs?F1349016312/oz1229.pdf"
+},
+{
+"data": "2026-12-29",
+"c": "cercetarea abuzurilor, corupției și pentru petiții",
+"doc": "https://www.cdep.ro/ords/co/docs?F97125838/oz12,29.pdf"
 }
 ],
 "termene": [
@@ -854,20 +1019,20 @@
 "zile": "45"
 },
 {
-"nr": "PL-x 821/2026",
-"t": "Ordonanța de urgență 58/2026: unele măsuri temporare în domeniul justiției, pentru modificarea art.294 alin.(2) din Legea nr.303/2022 privind statutul judecătorilor și procurorilor și a Legii nr.304/2022 privind organizarea judiciară, precum și pentru modificarea și completarea Legii nr.305/2022 privind Consiliul Superior al Magistraturii",
-"o": "Proiect de Lege pentru aprobarea Ordonanței de urgență a Guvernului nr.58/2026 privind unele măsuri temporare în domeniul justiției, pentru modificarea art.294 alin.(2) din Legea nr.303/2022 privind statutul judecătorilor și procurorilor și a Legii nr.304/2022 privind organizarea judiciară, precum și pentru modificarea și completarea Legii nr.305/2022 privind Consiliul Superior al Magistraturii",
-"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23755",
-"data": "2027-02-16",
-"zile": "30"
-},
-{
 "nr": "PL-x 723/2026",
 "t": "Se modifică art.103 din Legea nr.198/2023 a învățământului preuniversitar",
 "o": "Propunere legislativă pentru modificarea art.103 din Legea nr.198/2023 a învățământului preuniversitar",
 "u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23633",
 "data": "2027-02-17",
 "zile": "45"
+},
+{
+"nr": "PL-x 821/2026",
+"t": "Ordonanța de urgență 58/2026: unele măsuri temporare în domeniul justiției, pentru modificarea art.294 alin.(2) din Legea nr.303/2022 privind statutul judecătorilor și procurorilor și a Legii nr.304/2022 privind organizarea judiciară, precum și pentru modificarea și completarea Legii nr.305/2022 privind Consiliul Superior al Magistraturii",
+"o": "Proiect de Lege pentru aprobarea Ordonanței de urgență a Guvernului nr.58/2026 privind unele măsuri temporare în domeniul justiției, pentru modificarea art.294 alin.(2) din Legea nr.303/2022 privind statutul judecătorilor și procurorilor și a Legii nr.304/2022 privind organizarea judiciară, precum și pentru modificarea și completarea Legii nr.305/2022 privind Consiliul Superior al Magistraturii",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23755",
+"data": "2027-02-17",
+"zile": "30"
 },
 {
 "nr": "PL-x 747/2026",
@@ -1036,6 +1201,14 @@
 "u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23583",
 "data": "2027-03-04",
 "zile": "45 prelungit la 60 zile"
+},
+{
+"nr": "PL-x 722/2026",
+"t": "Se completează art.87 din Legea nr.161/2003 privind unele măsuri pentru asigurarea transparenței în exercitarea demnităților publice, a funcțiilor publice și în mediul de afaceri, prevenirea și sancționarea corupției",
+"o": "Propunere legislativă pentru completarea art.87 din Legea nr.161/2003 privind unele măsuri pentru asigurarea transparenței în exercitarea demnităților publice, a funcțiilor publice și în mediul de afaceri, prevenirea și sancționarea corupției",
+"u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23632",
+"data": "2027-03-09",
+"zile": "45"
 }
 ],
 "pareri": [
@@ -1738,6 +1911,41 @@
 "o": "Propunere legislativă pentru modificarea și completarea Legii nr.217/2016 privind diminuarea risipei alimentare",
 "data": "2027-01-22",
 "u": "https://www.senat.ro/Legis/Lista.aspx?cod=28229&pos=0&NR=b792&AN=2026"
+},
+{
+"nr": "B795/2026",
+"t": "Se modifică Ordonanța de urgență 195/2002 privind circulația pe drumurile publice",
+"o": "Propunere legislativă pentru modificarea și completarea Ordonanței de urgență a Guvernului nr.195/2002 privind circulația pe drumurile publice",
+"data": "2027-01-27",
+"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28233&pos=0&NR=b795&AN=2026"
+},
+{
+"nr": "B796/2026",
+"t": "Se completează art.139 al Legii nr.53 din 24 ianuarie 2003 - Codul Muncii",
+"o": "Propunere legislativă pentru completarea art.139 al Legii nr.53 din 24 ianuarie 2003 - Codul Muncii",
+"data": "2027-01-27",
+"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28234&pos=0&NR=b796&AN=2026"
+},
+{
+"nr": "B797/2026",
+"t": "Se modifică art.92 alin.(2) lit.c) din Legea fondului funciar nr.18/1991",
+"o": "Propunere legislativă pentru modificarea art.92 alin.(2) lit.c) din Legea fondului funciar nr.18/1991",
+"data": "2027-01-27",
+"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28236&pos=0&NR=b797&AN=2026"
+},
+{
+"nr": "B799/2026",
+"t": "Se modifică Ordonanța de urgență 54/2026 privind unele măsuri fiscal-bugetare, prorogarea unor termene și modificarea și completarea unor acte normative",
+"o": "Propunere legislativă pentru modificarea Ordonanței de urgență a Guvernului nr.54/2026 privind unele măsuri fiscal-bugetare, prorogarea unor termene și modificarea și completarea unor acte normative",
+"data": "2027-01-27",
+"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28237&pos=0&NR=b799&AN=2026"
+},
+{
+"nr": "B800/2026",
+"t": "Se completează art.6 din Ordonanța Guvernului nr.99/2000 privind comercializarea produselor și serviciilor de piață",
+"o": "Propunere legislativă pentru completarea art.6 din Ordonanța Guvernului nr.99/2000 privind comercializarea produselor și serviciilor de piață",
+"data": "2027-01-27",
+"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28238&pos=0&NR=b800&AN=2026"
 }
 ],
 "senat": [
