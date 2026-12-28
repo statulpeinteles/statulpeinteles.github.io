@@ -1,6 +1,7 @@
 // Știri: titluri din fluxurile RSS publice, grupate pe subiect, cu analiză și orientarea fiecărui titlu.
 // Datele: stiri.json (preia_stiri.py, lume.py, nota_text.py), analize_stiri.json, orientare.json (notele publicațiilor străine), teme.json (subiectele mari) și harta.json (Natural Earth, domeniu public). Pentru subiectele fără analiză, AI-ul răspunde la cerere.
 {
+for(const i of['std','stfa'])document.body.append(document.getElementById(i));   // în pagina Știri, ascunsă, ferestrele nu s-ar vedea de pe prima pagină
 const $=i=>document.getElementById(i),de=(n,p,s)=>n==1?`1 ${s}`:`${n} ${n%100>19||(n&&n%100==0)?'de ':''}${p}`;
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const ZI=new Intl.DateTimeFormat('ro-RO',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}),LU=new Intl.DateTimeFormat('ro-RO',{month:'long',year:'numeric',timeZone:'UTC'});
