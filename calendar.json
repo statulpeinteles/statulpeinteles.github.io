@@ -1,10 +1,10 @@
 {
 "la": {
-"plen": "2026-12-28T22:51+02:00",
-"comisii": "2026-12-28T22:51+02:00",
-"termene": "2026-12-28T22:51+02:00",
-"pareri": "2026-12-29T14:53+02:00",
-"senat": "2026-12-29T14:53+02:00"
+"plen": "2026-12-30T00:26+02:00",
+"comisii": "2026-12-30T00:26+02:00",
+"termene": "2026-12-30T00:26+02:00",
+"pareri": "2026-12-30T00:26+02:00",
+"senat": "2026-12-30T00:26+02:00"
 },
 "plen": {
 "zile": [
@@ -15,16 +15,6 @@
 "aprobata": "2026-12-28",
 "url": "https://www.cdep.ro/ords/pls/caseta/ecaseta2015.OrdineZi",
 "puncte": [
-{
-"nr": "-",
-"t": "Informare privind distribuirea unor documente la casetele deputaților, potrivit prevederilor art.94 din Regulamentul Camerei Deputaților",
-"o": "Informare privind distribuirea unor documente la casetele deputaților, potrivit prevederilor art.94 din Regulamentul Camerei Deputaților.",
-"u": "",
-"final": false,
-"rezerva": false,
-"urgenta": false,
-"org": false
-},
 {
 "nr": "Pl-x 102/2026",
 "t": "Se modifică Legea serviciilor comunitare de utilități publice nr.51/2006, a Legii serviciului de salubrizare a localităților nr.101/2006 și a Legii serviciului de alimentare cu apă și de canalizare nr.241/2006",
@@ -171,7 +161,7 @@
 "o": "Proiectul de Lege pentru modificarea și completarea Legii nr.95/2006 privind reforma în domeniul sănătății, republicată, cu modificările și completările ulterioare, în materia telemedicinei și pentru operaționalizarea Sistemului național integrat de telemedicină prespitalicească - APS 116117",
 "u": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?idp=23301",
 "final": true,
-"rezerva": true,
+"rezerva": false,
 "urgenta": false,
 "org": false
 },
@@ -927,88 +917,7 @@
 }
 ]
 },
-"comisii": [
-{
-"data": "2026-12-28",
-"c": "industrii și servicii",
-"doc": "https://www.cdep.ro/ords/co/docs?F56733181/oz12282926.pdf"
-},
-{
-"data": "2026-12-28",
-"c": "cultură, arte și mijloace de informare în masă",
-"doc": ""
-},
-{
-"data": "2026-12-28",
-"c": "drepturile omului, culte și problemele minorităților naționale",
-"doc": "https://www.cdep.ro/ords/co/docs?F607956357/12_28;%2029.pdf"
-},
-{
-"data": "2026-12-28",
-"c": "afaceri europene",
-"doc": "https://www.cdep.ro/ords/co/docs?F1426766432/oz122829.pdf"
-},
-{
-"data": "2026-12-28",
-"c": "agricultură, silvicultură, industrie alimentară și servicii specifice",
-"doc": "https://www.cdep.ro/ords/co/docs?F1535783971/Ord%20zi%2028-29.12.2026.pdf"
-},
-{
-"data": "2026-12-28",
-"c": "politică economică, reformă și privatizare",
-"doc": "https://www.cdep.ro/ords/co/docs?F1350758923/OZ%2028.12.2026.pdf"
-},
-{
-"data": "2026-12-28",
-"c": "învățământ",
-"doc": "https://www.cdep.ro/ords/co/docs?F1037431378/oz12_28_29.pdf"
-},
-{
-"data": "2026-12-28",
-"c": "cercetarea abuzurilor, corupției și pentru petiții",
-"doc": "https://www.cdep.ro/ords/co/docs?F2031793606/oz12,28.pdf"
-},
-{
-"data": "2026-12-29",
-"c": "cultură, arte și mijloace de informare în masă",
-"doc": ""
-},
-{
-"data": "2026-12-29",
-"c": "drepturile omului, culte și problemele minorităților naționale",
-"doc": "https://www.cdep.ro/ords/co/docs?F607956357/12_28;%2029.pdf"
-},
-{
-"data": "2026-12-29",
-"c": "afaceri europene",
-"doc": "https://www.cdep.ro/ords/co/docs?F1016452768/oz122829.pdf"
-},
-{
-"data": "2026-12-29",
-"c": "agricultură, silvicultură, industrie alimentară și servicii specifice",
-"doc": "https://www.cdep.ro/ords/co/docs?F1385621034/Ord%20zi%2028-29.12.2026.pdf"
-},
-{
-"data": "2026-12-29",
-"c": "tehnologia informației și comunicațiilor",
-"doc": "https://www.cdep.ro/ords/co/docs?F1499127857/Ordinea%20de%20zi%2029%20decembrie%202026.pdf"
-},
-{
-"data": "2026-12-29",
-"c": "transporturi și infrastructură",
-"doc": "https://www.cdep.ro/ords/co/docs?F88428245/Oz12282026.pdf"
-},
-{
-"data": "2026-12-29",
-"c": "sănătate și familie",
-"doc": "https://www.cdep.ro/ords/co/docs?F1349016312/oz1229.pdf"
-},
-{
-"data": "2026-12-29",
-"c": "cercetarea abuzurilor, corupției și pentru petiții",
-"doc": "https://www.cdep.ro/ords/co/docs?F97125838/oz12,29.pdf"
-}
-],
+"comisii": [],
 "termene": [
 {
 "nr": "PL-x 670/2026",
@@ -1946,14 +1855,37 @@
 "o": "Propunere legislativă pentru completarea art.6 din Ordonanța Guvernului nr.99/2000 privind comercializarea produselor și serviciilor de piață",
 "data": "2027-01-27",
 "u": "https://www.senat.ro/Legis/Lista.aspx?cod=28238&pos=0&NR=b800&AN=2026"
+},
+{
+"nr": "B801/2026",
+"t": "Unele măsuri pentru prevenirea arderii ilegale a deșeurilor precum și condițiile de achiziționare a deșeurilor și a altor materiale de la persoane fizice",
+"o": "Propunere legislativă privind unele măsuri pentru prevenirea arderii ilegale a deșeurilor precum și condițiile de achiziționare a deșeurilor și a altor materiale de la persoane fizice",
+"data": "2027-01-28",
+"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28240&pos=0&NR=b801&AN=2026"
+},
+{
+"nr": "B803/2026",
+"t": "Înființarea unui serviciu național pentru raportarea amenințărilor, hărțuirii și fraudelor din comunicările electronice private",
+"o": "Propunere legislativă privind înființarea unui serviciu național pentru raportarea amenințărilor, hărțuirii și fraudelor din comunicările electronice private",
+"data": "2027-01-28",
+"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28241&pos=0&NR=b803&AN=2026"
+},
+{
+"nr": "B804/2026",
+"t": "Se modifică articolul 22 din Legea poliției locale nr.155/2010",
+"o": "Propunere legislativă pentru modificarea articolului 22 din Legea poliției locale nr.155/2010",
+"data": "2027-01-28",
+"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28242&pos=0&NR=b804&AN=2026"
+},
+{
+"nr": "B805/2026",
+"t": "Se completează Ordonanța de urgență 41/2016 privind stabilirea unor măsuri de simplificare la nivelul administrației publice centrale, administrației publice locale și al instituțiilor publice și pentru modificarea și completarea unor acte normative",
+"o": "Propunere legislativă pentru completarea Ordonanței de urgență a Guvernului nr.41/2016 privind stabilirea unor măsuri de simplificare la nivelul administrației publice centrale, administrației publice locale și al instituțiilor publice și pentru modificarea și completarea unor acte normative",
+"data": "2027-01-28",
+"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28243&pos=0&NR=b805&AN=2026"
 }
 ],
 "senat": [
-{
-"data": "2026-12-29",
-"ora": "9:00 - 16:00",
-"ce": "Lucru în comisii"
-},
 {
 "data": "2026-12-30",
 "ora": "9:00 - 16:00",

@@ -1,9 +1,719 @@
 {
  "surse": {
-  "Senat": "2026-12-29T12:51+00:00",
-  "Cameră": "2026-12-28T22:51+02:00"
+  "Senat": "2026-12-30T00:27+02:00",
+  "Cameră": "2026-12-30T00:27+02:00"
  },
  "voturi": [
+  {
+   "id": "cd37632",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "12:18",
+   "pentru": 228,
+   "contra": 0,
+   "abtineri": 0,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37632&idl=1",
+   "grupuri": {
+    "PSD": [
+     85,
+     0,
+     0
+    ],
+    "AUR": [
+     52,
+     0,
+     0
+    ],
+    "PNL": [
+     17,
+     0,
+     0
+    ],
+    "USR": [
+     26,
+     0,
+     0
+    ],
+    "SOS RO": [
+     9,
+     0,
+     0
+    ],
+    "UDMR": [
+     6,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     7,
+     0,
+     0
+    ],
+    "Neafiliați": [
+     16,
+     0,
+     0
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "Proiectul de lege pentru aprobarea ordonantei adoptat de catre Camera Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare modificarea și completarea Ordonanței de urgență a Guvernului nr.46/2022, a Legii concurenței nr.21/1996, a Legii nr.307/2006, precum și a Legii nr.10/1995. Intervențiile legislative vizează consolidarea cadrului normativ privind examinarea investițiilor străine, reducerea termenelor pentru obținerea unor avize de mediu, precum și pentru apărarea împotriva incendiilor, în condițiile menținerii unor condiții riguroase de protecție a populației.",
+   "tip": "adoptare",
+   "numar": "PL 329/2026",
+   "titlu": "pentru aprobarea Ordonanței de urgență a Guvernului nr.17/2026 privind modificarea și completarea unor acte normative",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23214",
+   "verificat": true
+  },
+  {
+   "id": "cd37631",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "12:14",
+   "pentru": 218,
+   "contra": 0,
+   "abtineri": 2,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37631&idl=1",
+   "grupuri": {
+    "PSD": [
+     84,
+     0,
+     0
+    ],
+    "AUR": [
+     50,
+     0,
+     1
+    ],
+    "PNL": [
+     17,
+     0,
+     0
+    ],
+    "USR": [
+     22,
+     0,
+     0
+    ],
+    "SOS RO": [
+     8,
+     0,
+     0
+    ],
+    "UDMR": [
+     6,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     7,
+     0,
+     0
+    ],
+    "Neafiliați": [
+     14,
+     0,
+     1
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "adoptata de catre Camera Deputatilor",
+   "obiect": "Propunerea legislativă are ca obiect de reglementare instituirea unor măsuri privind transparența salarială și mecanismele de consolidare a aplicării principiului egalității de remunerare între femei și bărbați, în scopul garantării dreptului la remunerare egală pentru o muncă egală sau pentru o muncă de valoare egală. Inițiativa vizează transpunerea Directivei (UE) 2023/970 a Parlamentului European și a Consiliului, din 10 mai 2023 de consolidare a aplicării principiului egalității de remunerare pentru aceeași muncă sau pentru o muncă de aceeasi valoare între bărbați și femei prin transparență salarială și mecanisme de asigurare a respectării legii.",
+   "tip": "adoptare",
+   "numar": "PL 682/2026",
+   "titlu": "privind transparența salarială și consolidarea aplicării principiului egalității de remunerare între femei și bărbați pentru o muncă egală sau o muncă de valoare egală, precum și pentru modificarea și completarea unor acte normative",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23598",
+   "verificat": true
+  },
+  {
+   "id": "cd37630",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "12:11",
+   "pentru": 182,
+   "contra": 0,
+   "abtineri": 42,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37630&idl=1",
+   "grupuri": {
+    "PSD": [
+     83,
+     0,
+     0
+    ],
+    "AUR": [
+     53,
+     0,
+     0
+    ],
+    "PNL": [
+     0,
+     0,
+     15
+    ],
+    "USR": [
+     0,
+     0,
+     26
+    ],
+    "SOS RO": [
+     9,
+     0,
+     0
+    ],
+    "UDMR": [
+     7,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     7,
+     0,
+     0
+    ],
+    "Neafiliați": [
+     13,
+     0,
+     1
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "adoptat de catre Camera Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare modificarea și completarea Legii nr.95/2006, în sensul consolidării și dezvoltării cadrului normativ al telemedicinei în România. Inițiativa vizează introducerea unor garanții suplimentare de siguranță a pacientului, prin clarificarea condițiilor în care actul medical poate fi efectuat la distanță și prin întărirea obligațiilor privind trasabilitatea, confidențialitatea și securitatea datelor medicale. De asemenea, se propune înființarea Sistemului național integrat de telemedicină prespitalicească - APS 116117, ca serviciu public de interes național, organizat și coordonat de Ministerul Sănătății. Acest sistem operaționalizează numărul…",
+   "tip": "adoptare",
+   "numar": "PL 436/2026",
+   "titlu": "pentru modificarea și completarea Legii nr.95/2006 privind reforma în domeniul sănătății, republicată, cu modificările și completările ulterioare, în materia telemedicinei și pentru operaționalizarea Sistemului național integrat de telemedicină prespitalicească - APS 116117",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23301",
+   "verificat": true
+  },
+  {
+   "id": "cd37629",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "12:07",
+   "pentru": 224,
+   "contra": 0,
+   "abtineri": 1,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37629&idl=1",
+   "grupuri": {
+    "PSD": [
+     83,
+     0,
+     0
+    ],
+    "AUR": [
+     52,
+     0,
+     0
+    ],
+    "PNL": [
+     17,
+     0,
+     0
+    ],
+    "USR": [
+     26,
+     0,
+     0
+    ],
+    "SOS RO": [
+     9,
+     0,
+     0
+    ],
+    "UDMR": [
+     7,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     7,
+     0,
+     0
+    ],
+    "Neafiliați": [
+     13,
+     0,
+     1
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "adoptat de catre Camera Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare modificarea și completarea Ordonanței de urgență a Guvernului nr.41/2016, în sensul extinderii interdicției de solicitare a unor copii de pe avize sau alte documente emise de alte instituții publice și asupra activităților de control, precum și instituirea unui regim contravențional aplicabil nerespectării obligațiilor prevăzute de actul normativ menționat.",
+   "tip": "adoptare",
+   "numar": "PL 691/2026",
+   "titlu": "pentru modificarea și completarea Ordonanței de urgență a Guvernului nr.41/2016 privind stabilirea unor măsuri de simplificare la nivelul administrației publice centrale, administrației publice locale și al instituțiilor publice și pentru modificarea și completarea unor acte normative",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23308",
+   "verificat": true
+  },
+  {
+   "id": "cd37628",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "11:50",
+   "pentru": 158,
+   "contra": 2,
+   "abtineri": 3,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37628&idl=1",
+   "grupuri": {
+    "PSD": [
+     83,
+     0,
+     0
+    ],
+    "PNL": [
+     15,
+     0,
+     0
+    ],
+    "USR": [
+     24,
+     0,
+     0
+    ],
+    "SOS RO": [
+     0,
+     2,
+     3
+    ],
+    "UDMR": [
+     7,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     5,
+     0,
+     0
+    ],
+    "Neafiliați": [
+     14,
+     0,
+     0
+    ]
+   },
+   "rezultat": "",
+   "stadiu": "pe ordinea de zi a sedintelor Camerei Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare instituirea zilei de 29 decembrie ca Ziua Națională de Comemorare a Victimelor Legionarilor. Potrivit inițiativei, Parlamentul, Administrația Prezidențială, Guvernul, autoritățile administrației publice locale pot organiza, cu sprijinul instituțiilor culturale, educaționale, memoriale și militare, manifestări publice, ceremonii comemorative, conferințe, activități educative și culturale, în memoria persoanelor asasinate, persecutate sau afectate de violențele și acțiunile extremiste ale Mișcării Legionare.",
+   "tip": "adoptare",
+   "numar": "PL 129/2026",
+   "titlu": "pentru instituirea zilei de 29 decembrie ca Ziua Națională de Comemorare a Victimelor Legionarilor",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=22817",
+   "verificat": true
+  },
+  {
+   "id": "cd37627",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "11:49",
+   "pentru": 228,
+   "contra": 0,
+   "abtineri": 1,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37627&idl=1",
+   "grupuri": {
+    "PSD": [
+     85,
+     0,
+     0
+    ],
+    "AUR": [
+     54,
+     0,
+     0
+    ],
+    "PNL": [
+     17,
+     0,
+     0
+    ],
+    "USR": [
+     25,
+     0,
+     0
+    ],
+    "SOS RO": [
+     9,
+     0,
+     0
+    ],
+    "UDMR": [
+     7,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     6,
+     0,
+     1
+    ],
+    "Neafiliați": [
+     15,
+     0,
+     0
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "adoptat de catre Camera Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare modificarea și completarea Ordonanței de urgență a Guvernului nr.195/2002, în sensul stabilirii unor reguli pentru fluidizarea traficului în zonele în care două benzi se îngustează într-una singură, prin alternarea intrării vehiculelor de pe fiecare bandă.",
+   "tip": "adoptare",
+   "numar": "PL 221/2025",
+   "titlu": "pentru modificarea și completarea Ordonanței de urgență a Guvernului nr.195/2002 privind circulația pe drumurile publice",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=22458",
+   "verificat": true
+  },
+  {
+   "id": "cd37626",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "11:47",
+   "pentru": 216,
+   "contra": 1,
+   "abtineri": 9,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37626&idl=1",
+   "grupuri": {
+    "PSD": [
+     85,
+     0,
+     0
+    ],
+    "AUR": [
+     54,
+     0,
+     0
+    ],
+    "PNL": [
+     17,
+     0,
+     0
+    ],
+    "USR": [
+     24,
+     0,
+     1
+    ],
+    "SOS RO": [
+     5,
+     0,
+     3
+    ],
+    "UDMR": [
+     7,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     2,
+     0,
+     5
+    ],
+    "Neafiliați": [
+     12,
+     1,
+     0
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "adoptat de catre Camera Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare modificarea Legii nr.21/1991. Inițiativa vizează condițiile emiterii ordinului de respingere a cererii de acordare sau redobândire a cetățeniei române.",
+   "tip": "adoptare",
+   "numar": "PL 568/2026",
+   "titlu": "pentru modificarea Legii cetățeniei române nr.21/1991",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23481",
+   "verificat": true
+  },
+  {
+   "id": "cd37625",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "11:46",
+   "pentru": 223,
+   "contra": 0,
+   "abtineri": 4,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37625&idl=1",
+   "grupuri": {
+    "PSD": [
+     83,
+     0,
+     0
+    ],
+    "AUR": [
+     53,
+     0,
+     0
+    ],
+    "PNL": [
+     17,
+     0,
+     0
+    ],
+    "USR": [
+     24,
+     0,
+     0
+    ],
+    "SOS RO": [
+     7,
+     0,
+     2
+    ],
+    "UDMR": [
+     7,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     6,
+     0,
+     2
+    ],
+    "Neafiliați": [
+     16,
+     0,
+     0
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "adoptat de catre Camera Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare stabilirea unor măsuri de punere în aplicare a Regulamentului (UE) 2023/1543 al Parlamentului European și al Consiliului din 12 iulie 2023 privind ordinele europene de divulgare a probelor electronice și ordinele europene de păstrare a probelor electronice în cadrul procedurilor penale și pentru executarea pedepselor privative de libertate în urma unor proceduri penale.",
+   "tip": "adoptare",
+   "numar": "PL 467/2026",
+   "titlu": "pentru stabilirea unor măsuri de punere în aplicare a Regulamentului (UE) 2023/1543 al Parlamentului European și al Consiliului din 12 iulie 2023 privind ordinele europene de divulgare a probelor electronice și ordinele europene de păstrare a probelor electronice în cadrul procedurilor penale și pentru executarea pedepselor privative de libertate în urma unor proceduri penale",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23338",
+   "verificat": true
+  },
+  {
+   "id": "cd37624",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "11:45",
+   "pentru": 227,
+   "contra": 0,
+   "abtineri": 0,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37624&idl=1",
+   "grupuri": {
+    "PSD": [
+     82,
+     0,
+     0
+    ],
+    "AUR": [
+     53,
+     0,
+     0
+    ],
+    "PNL": [
+     17,
+     0,
+     0
+    ],
+    "USR": [
+     25,
+     0,
+     0
+    ],
+    "SOS RO": [
+     9,
+     0,
+     0
+    ],
+    "UDMR": [
+     7,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     8,
+     0,
+     0
+    ],
+    "Neafiliați": [
+     16,
+     0,
+     0
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "adoptat de catre Camera Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare modificarea Ordonanței Guvernului nr.33/2004, în sensul extinderii surselor de finanțare ale instituției publice, prin instituirea posibilității obținerii de venituri proprii din activități conexe domeniului maritim, în vederea asigurării cheltuielilor necesare bunei funcționări și a diminuării corespunzătoare a veniturilor alocate de la bugetul de stat.",
+   "tip": "adoptare",
+   "numar": "PL 125/2026",
+   "titlu": "pentru modificarea Ordonanței Guvernului nr.33/2004 privind înființarea, organizarea și funcționarea Agenției Române de Salvare a Vieții Omenești pe Mare - ARSVOM",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23016",
+   "verificat": true
+  },
+  {
+   "id": "cd37623",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "11:35",
+   "pentru": 220,
+   "contra": 0,
+   "abtineri": 3,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37623&idl=1",
+   "grupuri": {
+    "PSD": [
+     83,
+     0,
+     0
+    ],
+    "AUR": [
+     54,
+     0,
+     0
+    ],
+    "PNL": [
+     14,
+     0,
+     0
+    ],
+    "USR": [
+     23,
+     0,
+     0
+    ],
+    "SOS RO": [
+     9,
+     0,
+     0
+    ],
+    "UDMR": [
+     7,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     6,
+     0,
+     2
+    ],
+    "Neafiliați": [
+     14,
+     0,
+     1
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "adoptat de catre Camera Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare modificarea art.13 din Ordonanța de urgență a Guvernului nr.49/2019, în sensul protejării lucrătorilor independenți, (PFA) sau cu un singur angajat, precum și al păstrării posibilității de a presta servicii pe platforme digitale folosind și un autoturism care poate fi proprietatea operatorului, sau poate fi deținut în baza contract de comodat, închiriat sau în leasing.",
+   "tip": "adoptare",
+   "numar": "PL 717/2026",
+   "titlu": "pentru modificarea art.13 din Ordonanța de urgență a Guvernului nr.49/2019 privind activitățile de transport alternativ cu autoturism și conducător auto",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23626",
+   "verificat": true
+  },
+  {
+   "id": "cd37622",
+   "camera": "Cameră",
+   "data": "2026-12-29",
+   "ora": "11:34",
+   "pentru": 137,
+   "contra": 77,
+   "abtineri": 10,
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37622&idl=1",
+   "grupuri": {
+    "PSD": [
+     83,
+     0,
+     0
+    ],
+    "AUR": [
+     0,
+     53,
+     0
+    ],
+    "PNL": [
+     15,
+     0,
+     0
+    ],
+    "USR": [
+     0,
+     24,
+     0
+    ],
+    "SOS RO": [
+     8,
+     0,
+     1
+    ],
+    "UDMR": [
+     7,
+     0,
+     0
+    ],
+    "Minorități": [
+     10,
+     0,
+     0
+    ],
+    "UPR": [
+     1,
+     0,
+     7
+    ],
+    "Neafiliați": [
+     13,
+     0,
+     2
+    ]
+   },
+   "rezultat": "Adoptat",
+   "stadiu": "adoptat de catre Camera Deputatilor",
+   "obiect": "Proiectul de lege are ca obiect de reglementare modificarea Legii nr.51/2006, modificarea și completarea Legii nr.101/2006 și a Legii nr.241/2006, în scopul consolidării capacității administrative și decizionale a autorităților publice locale și a asociațiilor de dezvoltare intercomunitară, precum și al asigurării unui cadru legal clar și predictibil pentru operatorii serviciilor de utilități publice. Inițiativa vizează, printre altele: creșterea calității serviciilor comunitare de utilități publice și a eficienței acestora, întărirea capacității instituționale a autorităților locale și a asociațiilor de dezvoltare intercomunitară, transparentizarea și predictibilitatea deciziei tarifare,…",
+   "tip": "adoptare",
+   "numar": "PL 102/2026",
+   "titlu": "pentru modificarea și completarea Legii serviciilor comunitare de utilități publice nr.51/2006, a Legii serviciului de salubrizare a localităților nr.101/2006 și a Legii serviciului de alimentare cu apă și de canalizare nr.241/2006",
+   "fisa": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=23011",
+   "verificat": true
+  },
   {
    "id": "cd37598",
    "camera": "Cameră",
