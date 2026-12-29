@@ -17,6 +17,9 @@ env:
   # Modelul nostru, care dă nota articolelor: model-stiri.tar.gz din versiunea „model-1” a depozitului
   NOTA: model-1
   NOTA_SHA: 7fc29aa6511c709bc6c8c07722f4dfb0e3153ce451db7dc4b8dc535fb4955058
+  # Al doilea model al nostru: unește știrile despre același eveniment (versiunea „grup-1”)
+  GRUP: grup-1
+  GRUP_SHA: 78bea921d9f38ff68ef14324e1481e8d88e29a7fe7ff871731b9e8c5c3b37294
 jobs:
   # Partea care citește internetul și folosește programe străine nu are nicio cheie și nu poate scrie nicăieri
   aduna:
@@ -74,6 +77,21 @@ jobs:
           cd "$RUNNER_TEMP/lucru"; "$RUNNER_TEMP/n/bin/python" nota_text.py ~/nota; touch notat
       - name: Pune notele deja date
         run: cd "$RUNNER_TEMP/lucru"; [ -f notat ] || python3 nota_text.py
+      - name: Ia modelul de grupare din memoria robotului
+        uses: actions/cache@v6
+        with:
+          path: ~/grup
+          key: grup-${{ env.GRUP_SHA }}
+      # Unește grupurile despre același eveniment. Dacă nu merge, știrile rămân grupate după cuvinte, ca înainte.
+      - name: Unește știrile despre același eveniment
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          if [ ! -s ~/grup/model.bin ]; then
+            curl -sSfL --retry 3 -o "$RUNNER_TEMP/g.tar.gz" "https://github.com/$GITHUB_REPOSITORY/releases/download/$GRUP/model-grup.tar.gz"
+            echo "$GRUP_SHA  $RUNNER_TEMP/g.tar.gz" | sha256sum -c -; mkdir -p ~/grup; tar -xzf "$RUNNER_TEMP/g.tar.gz" -C ~/grup
+          fi
+          cd "$RUNNER_TEMP/lucru"; "$RUNNER_TEMP/n/bin/python" uneste_stiri.py ~/grup
       - uses: actions/upload-artifact@v7
         with:
           name: stiri

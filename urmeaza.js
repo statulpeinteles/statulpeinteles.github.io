@@ -18,13 +18,18 @@ function arata(){$('ur-z').replaceChildren(...zile.map(d=>{const b=el('button'),
  if(t.length){const u=el('ul','ur-c');for(const x of t){const l=el('li');l.append(leg(x.t,x.u));u.append(l)}B.push(ur('Expiră termenul la Cameră',el('p','','Dacă nu sunt votate până atunci, trec singure la Senat.'),u))}
  o.replaceChildren(...(B.length?B:[el('p','','Nu e nimic anunțat pentru această zi.')]))}
 arata();
+/* Ce s-a votat deja: aceeași lege la Senat și, uneori, o propunere apropiată (asemanatoare.json, găsite pe laptop: algoritm/legi) */
+let AS={};const votat=(v,o)=>{const a=v.c=='Senat'?'Senatul':'Camera Deputaților',f=v.r=='a'?`a adoptat${o}`:`a respins${o}`;return[`${a} ${f}`,` pe ${zi(v.d)}, cu ${deLa(v.v[0],v.v[0]==1?'vot':'voturi')} pentru și ${v.v[1]||'niciunul'} împotrivă.`]};
+const inainte=(l,u)=>{const x=AS[u];if(!x)return l;if(x.s){const[a,b]=votat(x.s,'-o'),p=el('p','ur-as');p.append(leg(a,x.s.u),b);l.append(p)}
+ if(x.a){const v=x.a,p=el('p','ur-as',`O propunere apropiată, ${v.r=='a'?'adoptată':'respinsă'} de ${v.c=='Senat'?'Senat':'Camera Deputaților'} pe ${zi(v.d)}: `);p.append(leg(v.t,v.u));l.append(p)}return l};
 /* Ordinea de zi */
 let n=8,q='';const L=D.plen?.puncte??[],trec=plen.length&&plen.at(-1)<azi;$('ur-pl').textContent=L.length?`${trec?'Ultima ordine de zi, pentru':'Pentru'} ${D.plen.cand}. ${deLa(L.length,'puncte')}, în ordinea oficială.`:'Nu e publicată nicio ordine de zi.';
-const rand=x=>{const l=el('li'),b=el('b');b.append(leg(x.t,x.u));b.title=x.o;l.append(b,el('strong','ur-s',x.final?'Vot final':''),el('p','',[x.nr,x.org?'lege organică, are nevoie de majoritatea tuturor deputaților':'',x.urgenta?'procedură de urgență':''].filter(Boolean).join(' · ')));return l};
+const rand=x=>{const l=el('li'),b=el('b');b.append(leg(x.t,x.u));b.title=x.o;l.append(b,el('strong','ur-s',x.final?'Vot final':''),el('p','',[x.nr,x.org?'lege organică, are nevoie de majoritatea tuturor deputaților':'',x.urgenta?'procedură de urgență':''].filter(Boolean).join(' · ')));return inainte(l,x.u)};
 const lista=()=>{const w=norm(q).split(/\s+/).filter(Boolean),R=L.filter(x=>w.every(z=>norm(x.t+' '+x.o+' '+x.nr).includes(z)));$('ur-l').replaceChildren(...(R.length?R.slice(0,n).map(rand):[el('li','','Nicio lege de pe ordinea de zi nu se potrivește.')]));$('ur-m').hidden=R.length<=n};
 $('ur-m').onclick=()=>{n+=20;lista()};$('ur-q').oninput=e=>{q=e.target.value;n=8;lista()};lista();
 /* Termene */
-let nt=6;const tl=()=>{$('ur-t').replaceChildren(...(ter.length?ter.slice(0,nt).map(x=>{const l=el('li'),b=el('b');b.append(leg(x.t,x.u));b.title=x.o;l.append(b,el('strong','ur-s',cap(cand(x.data))),el('p','',`${x.nr} · termen de ${x.zile} de zile, până pe ${zi(x.data)}`));return l}):[el('li','','Niciun termen apropiat.')]));$('ur-tm').hidden=ter.length<=nt};$('ur-tm').onclick=()=>{nt=99;tl()};tl();
+let nt=6;const tl=()=>{$('ur-t').replaceChildren(...(ter.length?ter.slice(0,nt).map(x=>{const l=el('li'),b=el('b');b.append(leg(x.t,x.u));b.title=x.o;l.append(b,el('strong','ur-s',cap(cand(x.data))),el('p','',`${x.nr} · termen de ${x.zile} de zile, până pe ${zi(x.data)}`));return inainte(l,x.u)}):[el('li','','Niciun termen apropiat.')]));$('ur-tm').hidden=ter.length<=nt};$('ur-tm').onclick=()=>{nt=99;tl()};tl();
+CIF.ia('asemanatoare.json').then(d=>{AS=d.l??{};$('ur-as').hidden=!Object.keys(AS).length;lista();tl()}).catch(()=>{});
 const cd=['plen','comisii','termene'].map(k=>D.la?.[k]).filter(Boolean).sort()[0],se=D.la?.senat;$('ur-la').textContent=[cd&&`Camera Deputaților: citit pe ${zi(cd)}.`,se&&`Senatul: citit pe ${zi(se)}.`].filter(Boolean).join(' ');
 });
 /* Pe prima pagină: ce e pe ordinea de zi */
