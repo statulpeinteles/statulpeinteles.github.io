@@ -19,7 +19,7 @@ function arata(){$('ur-z').replaceChildren(...zile.map(d=>{const b=el('button'),
  o.replaceChildren(...(B.length?B:[el('p','','Nu e nimic anunțat pentru această zi.')]))}
 arata();
 /* Ce s-a votat deja: aceeași lege la Senat și, uneori, o propunere apropiată (asemanatoare.json, găsite pe laptop: algoritm/legi) */
-let AS={};const votat=(v,o)=>{const a=v.c=='Senat'?'Senatul':'Camera Deputaților',f=v.r=='a'?`a adoptat${o}`:`a respins${o}`;return[`${a} ${f}`,` pe ${zi(v.d)}, cu ${deLa(v.v[0],v.v[0]==1?'vot':'voturi')} pentru și ${v.v[1]||'niciunul'} împotrivă.`]};
+let AS={};const votat=(v,o)=>{const a=v.c=='Senat'?'Senatul':'Camera Deputaților',f=v.r=='a'?`a adoptat${o}`:`a respins${o}`;const nv=n=>deLa(n,n==1?'vot':'voturi'),[p,c,ab]=v.v;return[`${a} ${f}`,` pe ${zi(v.d)}`+(v.r=='a'?`, cu ${nv(p)} pentru și ${c||'niciunul'} împotrivă.`:v.f=='respingere'?`: ${nv(p)} pentru respingere, ${c||'niciunul'} împotriva respingerii.`:v.f=='adoptare'?`. Legea a strâns doar ${nv(p)} pentru; ${c} împotrivă și ${ab} ${ab==1?'abținere':'abțineri'}.`:'.')]};
 const inainte=(l,u)=>{const x=AS[u];if(!x)return l;if(x.s){const[a,b]=votat(x.s,'-o'),p=el('p','ur-as');p.append(leg(a,x.s.u),b);l.append(p)}
  if(x.a){const v=x.a,p=el('p','ur-as',`O propunere apropiată, ${v.r=='a'?'adoptată':'respinsă'} de ${v.c=='Senat'?'Senat':'Camera Deputaților'} pe ${zi(v.d)}: `);p.append(leg(v.t,v.u));l.append(p)}return l};
 /* Ordinea de zi */
