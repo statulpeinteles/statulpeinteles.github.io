@@ -6,6 +6,8 @@ const CU={PSD:['#C8102E','#ef5366'],AUR:['#9a7a12','#d4af37'],PNL:['#0057B7','#5
 const pr=(a,b)=>Math.round(100*a/b)+'%',luna=d=>CIF.zi(d).replace(/^\d+ /,''),fara=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 // Grupurile cu care votează practic la fel de des: la cel mult 5 puncte de primul
 const egale=o=>{const[,a,b]=o.pa[0];return o.pa.filter(([,x,y])=>a/b-x/y<=.05).map(x=>x[0])},ca=o=>{const L=egale(o);return L.length>3?'cu mai multe grupuri':'ca '+(L.length>1?L.slice(0,-1).join(', ')+' și '+L.at(-1):L[0])};
+// Linkurile spre pagina veche, „Cine votează cu cine”, ajung aici
+if(location.hash=='#apropiati')history.replaceState(history.state,'','#hartavot');
 CIF.pagina('hartavot',['harta-oameni.json'],D=>{
   let c='Cameră',om=null,pa=null,O,I,K,Z=1,lat=0,svg,inel,tt;
   const buton=(cls,f,...x)=>{const l=h('li'),b=h('button',cls);b.type='button';b.append(...x);b.onclick=f;l.append(b);return l};
@@ -23,6 +25,18 @@ CIF.pagina('hartavot',['harta-oameni.json'],D=>{
   function stare(){for(const b of $('hv-p').children)b.setAttribute('aria-pressed',b.dataset.p==pa);if(!svg)return;const V=om&&new Set([om.i,...om.v.map(v=>v[0])]);svg.classList.toggle('st',!!(om||pa));
     for(const o of O){o.el.classList.toggle('on',om?V.has(o.i):o.p==pa);o.el.setAttribute('r',(o==om?10:6)*Math.min(Z,1.5))}for(const t of svg.querySelectorAll('.hv-et'))t.classList.toggle('on',t.dataset.p==(om?om.p:pa));
     if(om){inel.setAttribute('cx',om.a);inel.setAttribute('cy',om.b);inel.setAttribute('r',om.e*K)}inel.setAttribute('visibility',om?'visible':'hidden')}
+  // Un rând pentru un vot: titlul simplu, dacă îl avem, altfel cel oficial; dedesubt data și cine cum a votat
+  const zice=(y,r)=>r?y?'pentru respingere':'nu a susținut respingerea':y?'pentru':'nu a votat pentru';
+  const voturi=(L,cum)=>{const u=h('ul','hv-vo');for(const[id,y]of L){const f=D[c].vt[id];if(!f)continue;const[d,n,t,a,r]=f,S=window.VOT,v=S?.D?.voturi?.find(x=>x.id==id),l=h('li'),b=h(v?'button':'a','',S?.ex?.({id,numar:n})?.[0]||t);
+    if(v){b.type='button';b.onclick=()=>S.deschide(v)}else{b.href=a;b.target='_blank';b.rel='noopener noreferrer'}l.append(b,h('small','',`${CIF.zi(d)} · ${cum(y,r)}`));u.append(l)}return u};
+  // Partidele, două câte două: poziția unui grup e votul majorității lui
+  let per=['PSD','PNL'];
+  function perechi(){const d=D[c],P=[...new Set(Object.keys(d.pp).flatMap(k=>k.split('|')))].sort((a,b)=>O.filter(o=>o.p==b).length-O.filter(o=>o.p==a).length),ia=(a,b)=>d.pp[a+'|'+b]??d.pp[b+'|'+a],t=$('ap-p');if(!per.every(p=>P.includes(p)))per=['PSD','PNL'];
+    $('hv-pm').textContent=`Din 100 de voturi disputate, la câte majoritățile celor două grupuri au votat la fel, din ${luna(d.de)} până pe ${CIF.zi(d.ultim)}. Apasă pe un pătrat.`;
+    t.style.setProperty('--n',P.length);t.replaceChildren(h('span'),...P.map(p=>h('span','ap-cp',p)));
+    P.forEach((a,i)=>{t.append(h('span','ap-cr',a));P.forEach((b,j)=>{if(i==j){t.append(h('span','ap-ce'));return}const x=ia(a,b),e=h('button','',x?Math.round(100*x[0]/x[1]):'–');e.type='button';e.style.setProperty('--x',x?pr(x[0],x[1]):'0%');e.setAttribute('aria-label',x?`${a} și ${b}: ${pr(x[0],x[1])}`:`${a} și ${b}: prea puține voturi`);e.setAttribute('aria-pressed',per.includes(a)&&per.includes(b));e.onclick=()=>{per=[a,b];perechi();t.children[(i+1)*(P.length+1)+j+1].focus({preventScroll:true})};t.append(e)})});
+    const[a,b]=per,x=ia(a,b),F=$('ap-pd');if(!x){F.replaceChildren(h('p','hv-m','Prea puține voturi ca să le putem compara.'));return}const q=h('p');q.append(`${a} și ${b} au votat la fel la `,h('strong','',`${x[0]} din ${de(x[1],'voturi')}`),'.');F.replaceChildren(q);
+    if(x[2].length){const inv=!d.pp[a+'|'+b];F.append(h('h3','','Unde s-au despărțit ultima dată'),voturi(x[2],(y,r)=>`${(inv?!y:y)?a:b} a votat pentru${r?' respingere':''}, ${(inv?!y:y)?b:a} nu`))}}
   function fisa(){const F=$('hv-f'),d=D[c],m=x=>h('p','hv-m',x);
     if(!om){F.replaceChildren(h('h2','','Alege un om'),m('Apasă pe un punct sau caută un nume. Vezi cât de des votează altfel decât grupul lui și cine votează cel mai des ca el.'),h('h3','','Cercurile goale'),m('Sunt neafiliații: parlamentari care nu fac parte din niciun grup.'));return}
     const a=h('a','','Pagina oficială'),t=m(`${om.p==NA?'neafiliat':om.p} · ${om.j} · `);a.href=om.u;a.target='_blank';a.rel='noopener noreferrer';t.append(a);F.replaceChildren(h('h2','',om.n),t);
@@ -31,6 +45,7 @@ CIF.pagina('hartavot',['harta-oameni.json'],D=>{
     if(om.pa.length){const u=h('ul','hv-r');for(const[q,x,y]of om.pa){const l=h('li'),b=h('div'),i=h('i');i.style.cssText=`width:${100*x/y}%;--p:${cul(q)}`;b.append(i);l.append(h('b','',q),b,h('span','',pr(x,y)));u.append(l)}F.append(h('h3','','Cât de des votează ca majoritatea din'),u)}
     else F.append(h('h3','','Prea puține voturi'),m(`Din ${luna(d.de)}, a votat prea rar la legile disputate ca să îl putem compara.`));
     if(om.v.length){const u=h('ul','hv-v');for(const[i,x,y]of om.v){const o=I[i];if(o)u.append(buton('',()=>alege(o),h('b','',o.n),h('span','',`${o.p==NA?'neafiliat':o.p} · ${x} din ${y}`)))}F.append(h('h3','','Votează cel mai des la fel cu'),u)}
+    if(om.al.length&&om.p!=NA)F.append(h('h3','',om.al.length<om.ab?.[0]?'Ultimele dăți când a votat altfel decât grupul':'Când a votat altfel decât grupul'),voturi(om.al,zice));
     if(om.m.length>1)F.append(h('h3','','Grupurile prin care a trecut'),m(om.m.map(([g,z],i)=>i?`${g} (din ${luna(z)})`:g).join(' → ')))}
   const alege=o=>{om=o;if(o)pa=null;stare();fisa()};
   function camera(k,i){c=k;const d=D[c];O=d.oameni;I=Object.fromEntries(O.map(x=>[x.i,x]));om=pa=null;for(const b of $('hv-c').children)b.setAttribute('aria-pressed',b.dataset.c==c);window.aluneca?.($('hv-c'));
@@ -41,10 +56,10 @@ CIF.pagina('hartavot',['harta-oameni.json'],D=>{
     $('hv-n').replaceChildren(...L.map(o=>{const z=h('div'),e=h('i'),[p,x,y]=o.pa[0],f=[...new Set(o.m.map(q=>q[0]))].filter(q=>q!=NA);e.style.cssText=`width:${100*x/y}%;--p:${cul(p)}`;z.append(e);
       return buton('',()=>{alege(o);$('hv-g').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},h('b','',o.n),h('span','d',f.length?`${f.join(', ')} înainte · acum ${ca(o)}`:`votează ${ca(o)}`),z,h('span','',pr(x,y)))}));
     $('hv-d').textContent=`Harta de aici folosește ${de(d.voturi,'voturi finale')} din ${sen?'Senat':'Camera Deputaților'}, din februarie 2025 până pe ${CIF.zi(d.ultim)}. „Altfel” înseamnă că unul a votat pentru, iar celălalt împotrivă sau s-a abținut. Absențele nu se numără.`;
-    harta();fisa();if(i)alege(I[i])}
+    harta();fisa();perechi();if(i)alege(I[i])}
   $('hv-c').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.c!=c)camera(b.dataset.c)};
   const T=Object.entries(D).flatMap(([k,d])=>d.oameni.map(o=>({k,o,t:fara(`${o.n} ${o.j} ${o.p}`)}))),q=$('hv-q'),gol=()=>$('hv-l').replaceChildren();
   q.oninput=()=>{const w=fara(q.value.trim()).split(/\s+/).filter(Boolean),R=w.join('').length<2?[]:T.filter(x=>w.every(z=>x.t.includes(z)));$('hv-l').replaceChildren(...R.slice(0,7).map(({k,o})=>buton('',()=>{q.value='';gol();camera(k,o.i)},h('b','',o.n),h('span','',`${o.p==NA?'neafiliat':o.p}, ${o.j}`))));if(!R.length&&w.join('').length>1){const l=h('li','hv-0','Nu am găsit pe nimeni.');$('hv-l').append(l)}};
   q.onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();$('hv-l').querySelector('button')?.click()}if(e.key=='Escape')gol()};
-  camera('Cameră');new ResizeObserver(()=>{const w=$('hv-h').clientWidth;if(w&&w!=lat)harta()}).observe($('hv-h'))});
+  addEventListener('voturi:gata',()=>{perechi();if(om)fisa()});camera('Cameră');new ResizeObserver(()=>{const w=$('hv-h').clientWidth;if(w&&w!=lat)harta()}).observe($('hv-h'))});
 }
