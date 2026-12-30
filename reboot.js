@@ -20,6 +20,10 @@ addEventListener('DOMContentLoaded',()=>{
     umple();new MutationObserver(umple).observe(ul,{childList:true,subtree:true});
     // lumina care urmărește mouse-ul pe carduri
     addEventListener('pointermove',e=>{const c=e.target.closest?.('.stg-k,.gv,.lch,.rcf,.cep-w,.jdh-c,.fs-c,.stz-l a,.dto-c');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')},{passive:true});
+    // cardul județului: o bară cu împărțirea pe partide, făcută din aceleași buline
+    const jc=$('#jdh-c'),bara=()=>{if(!jc||jc.querySelector('.rb-bar'))return;const L=[...jc.querySelectorAll('.jdh-p li')];if(!L.length)return;const b=document.createElement('div');b.className='rb-bar';b.setAttribute('aria-hidden','true');
+      for(const li of L){const i=li.querySelector('.jdh-o i');if(!i)continue;const s=document.createElement('i');s.style.flexGrow=li.querySelectorAll('.jdh-o i').length;s.style.background=i.style.background;b.append(s)}jc.querySelector('.jdh-p').before(b)};
+    if(jc){bara();new MutationObserver(bara).observe(jc,{childList:true})}
     az.hidden=true;document.body.classList.add('rb-nou');
   }
   if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;

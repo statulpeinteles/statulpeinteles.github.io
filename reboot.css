@@ -273,3 +273,81 @@ body.rb [data-v]:not(#acasa):not([hidden])>.band~.band~.band{animation-delay:.24
 /* eticheta paginii: pătratul e fundal, nu element separat (titlul nu e mereu flex) */
 body.rb .nou .band .in>h1{display:block;padding-left:20px;background:linear-gradient(var(--act),var(--act)) 0 50%/8px 8px no-repeat;font-size:14px}
 body.rb .nou .band .in>h1::before{content:none}
+
+/* ================= Ceasul Parlamentului, când nu e anunțată nicio ședință ================= */
+body.rb .cep-2:has(#cep-c[hidden]):has(#cep-o[hidden]){grid-template-columns:minmax(0,1fr)}
+body.rb .cep-2:has(#cep-c[hidden]):has(#cep-o[hidden])>.cep-w:first-child{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 28px;padding:18px 28px}
+body.rb .cep-2:has(#cep-c[hidden]):has(#cep-o[hidden])>.cep-w:first-child h3{margin:0;color:var(--ink);padding-left:20px;background:linear-gradient(var(--dim),var(--dim)) 0 50%/8px 8px no-repeat}
+body.rb .cep-2:has(#cep-c[hidden]):has(#cep-o[hidden])>.cep-w:first-child .cep-q{margin:0;font-size:15px;line-height:22px}
+body.rb .cep-2:has(#cep-c[hidden]):has(#cep-o[hidden]) #cep-p:empty{display:none}
+body.rb .cep-2:has(#cep-c[hidden]):has(#cep-o[hidden]) .cep-f{grid-template-columns:repeat(3,minmax(0,1fr));max-width:620px}
+body.rb .cep-2:has(#cep-c[hidden]):has(#cep-o[hidden]) .cep-l{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+
+/* ================= cardul județului: fără gol la mijloc ================= */
+body.rb .jdh-c h3{font:600 32px/38px "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.04em}
+body.rb .jdh-s{font:400 13px/20px var(--rb-m)!important;margin-top:6px!important}
+body.rb .rb-bar{display:flex;gap:2px;height:10px;margin:22px 0 0;border-radius:3px;overflow:hidden}
+body.rb .rb-bar i{flex:1 1 0;min-width:4px}
+body.rb .jdh-p{flex:1;display:flex;flex-direction:column;margin:14px 0 18px}
+body.rb .jdh-p li{flex:1 1 44px;max-height:62px;padding:0;border-bottom:1px solid var(--rb-b);font-size:17px}
+body.rb .jdh-p li:last-child{border-bottom:0}
+body.rb .jdh-p li>span:first-child{font-weight:500}
+body.rb .jdh-p b{font:600 20px/26px "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.02em}
+body.rb .jdh-o{gap:5px}
+body.rb .jdh-o i{width:14px;height:14px}
+body.rb .jdh-c .jdh-b{margin-top:0;padding-top:20px;border-top:1px solid var(--rb-b)}
+body.rb .jdh-b p:first-child{font:400 13px/20px var(--rb-m)}
+
+/* ================= Fila zilei ================= */
+body.rb .fz-q{font:400 13px/20px var(--rb-m)}
+body.rb .fz-f{grid-template-columns:260px minmax(0,1fr);gap:64px;margin-top:36px;align-items:start}
+body.rb .fz-foaie{padding:44px 16px 26px;border-radius:6px;color:#111214;box-shadow:0 7px 0 -3px #d8d5ca,0 14px 0 -6px #bdbab0,0 24px 40px -18px rgba(0,0,0,.55)}
+body.rb .fz-foaie::before{top:16px;height:8px;margin:0 26px;background:radial-gradient(circle,#111214 3px,transparent 3.5px) 50% 0/30px 8px repeat-x}
+body.rb .fz-foaie #fz-s{font:400 13px/20px var(--rb-m);color:#55565a}
+body.rb .fz-foaie #fz-n{font:400 132px/1.02 "Cutive Mono",var(--rb-m);letter-spacing:-.08em;margin:2px 0 0 -.06em}
+body.rb .fz-foaie #fz-l{font:600 22px/28px "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.02em;padding-top:12px;margin:6px 22px 0;border-top:1px solid #11121433}
+body.rb .fz-b{margin-top:26px;gap:1px;background:var(--rb-b);border:1px solid var(--rb-b);border-radius:6px;overflow:hidden}
+body.rb .fz-b button{border-radius:0;min-height:44px;background:var(--rb-c);font:400 13px/20px var(--rb-m);transition:background-color .2s}
+body.rb .fz-b button:disabled{background:var(--rb-c);opacity:.55}
+body.rb .fz-b button:hover:not(:disabled){background:var(--rb-h)}
+
+body.rb .fz-e{position:relative}
+body.rb .fz-a{display:flex;align-items:baseline;gap:18px;font:400 13px/20px var(--rb-m);color:var(--dim)}
+body.rb .fz-a b{font:400 clamp(64px,7vw,104px)/.95 "Cutive Mono",var(--rb-m);letter-spacing:-.07em;color:transparent;-webkit-text-stroke:1.5px var(--act);margin-right:-18px}
+body.rb .fz-a b+*{margin:0}
+body.rb .fz .fz-x{margin-top:18px;font-size:clamp(26px,2.5vw,36px);line-height:1.24;max-width:24em}
+body.rb .fz-e ul{margin-top:36px;grid-template-columns:minmax(0,1fr);gap:0;border-left:1px solid var(--rb-b)}
+body.rb .fz-e li{position:relative;display:grid;grid-template-columns:84px minmax(0,1fr);gap:0 12px;align-items:baseline;padding:14px 0 14px 28px;border-top:0}
+body.rb .fz-e li+li{border-top:1px solid var(--rb-b)}
+body.rb .fz-e li::before{content:"";position:absolute;left:-4px;top:23px;width:7px;height:7px;background:var(--act)}
+body.rb .fz-e li b{font:400 20px/27px "Cutive Mono",var(--rb-m);letter-spacing:-.04em;color:var(--act)}
+body.rb .fz-e li p{max-width:38em}
+
+body.rb .fz .fz-t{margin:64px 0 0;padding:0 0 14px;font:400 13px/20px var(--rb-m);color:var(--dim)}
+body.rb .fz-o{gap:1px;background:var(--rb-b);border:1px solid var(--rb-b);border-radius:var(--rb-r);overflow:hidden}
+body.rb .fz-o li{grid-template-columns:88px minmax(0,1fr);gap:20px;padding:22px 24px;border-radius:0;background:var(--rb-c);transition:background-color .25s}
+body.rb .fz-o li:hover{background:var(--rb-h)}
+body.rb .fz-o li>div{display:grid;grid-template-columns:minmax(0,1fr)}
+body.rb .fz-i{width:88px;height:88px;border-radius:6px}
+body.rb .fz-i img{filter:grayscale(1) contrast(1.05);transition:filter .4s,transform .6s var(--rb-e)}
+body.rb .fz-o li:hover .fz-i img{filter:none;transform:scale(1.05)}
+body.rb .fz-o li b{order:-1;margin:0 0 4px;font:400 15px/20px "Cutive Mono",var(--rb-m);color:var(--act)}
+body.rb .fz-o a{font-size:20px;line-height:26px;letter-spacing:-.02em}
+body.rb .fz-o p{font-size:15px;line-height:22px}
+body.rb .fz-w{font:400 12px/20px var(--rb-m)}
+@media(max-width:1000px){
+ body.rb .cep-2:has(#cep-c[hidden]):has(#cep-o[hidden]) .cep-l{grid-template-columns:minmax(0,1fr)}
+ body.rb .cep-2:has(#cep-c[hidden]):has(#cep-o[hidden])>.cep-w:first-child{padding:16px 20px}
+ body.rb .fz-f{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:22px}
+ body.rb .fz-foaie{display:grid;grid-template-columns:auto 1fr;gap:0 18px;align-items:center;text-align:left;padding:34px 22px 18px}
+ body.rb .fz-foaie #fz-n{font-size:84px;grid-row:1/3}
+ body.rb .fz-foaie #fz-l{margin:0;padding:0;border:0}
+ body.rb .fz-a b{margin-right:-10px}
+ body.rb .fz-e li{grid-template-columns:64px minmax(0,1fr);padding-left:20px}
+ body.rb .fz .fz-t{margin-top:40px}
+ body.rb .fz-o li{grid-template-columns:72px minmax(0,1fr);gap:16px;padding:16px 18px}
+ body.rb .fz-i{width:72px;height:72px}
+}
+body.rb .fz-foaie #fz-n{font:600 124px/1 "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.06em;margin:6px 0 0}
+body.rb .fz-a b{margin-right:0}
+@media(max-width:1000px){body.rb .fz-foaie #fz-n{font-size:80px}}
