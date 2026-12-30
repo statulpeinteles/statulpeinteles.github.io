@@ -1,0 +1,275 @@
+/* Macheta „reboot”, varianta editorială: aceeași pagină și aceeași așezare, alt aspect. Se încarcă ultimul, doar în macheta-reboot.html.
+   Idei: grile lipite (celule despărțite de o linie de 1px), colțuri mici, etichete mono, un singur bloc crem pe secțiune, mișcare scurtă. */
+body.rb{--bg:light-dark(#f4f3ee,#0c0d0e);--soft:light-dark(#fff,#131415);--rb-c:light-dark(#fff,#131415);--rb-h:light-dark(#faf9f5,#191a1c);--rb-b:light-dark(rgba(0,0,0,.12),rgba(255,255,255,.1));--rb-crem:#f1efe7;--rb-r:10px;--rb-e:cubic-bezier(.2,.7,.2,1);--mw:1180px;--rb-m:"IBM Plex Mono",ui-monospace,monospace;background:var(--bg);counter-reset:sec;-webkit-font-smoothing:antialiased}
+
+/* antetul: linie fină, linkuri cu subliniere care crește */
+body.rb .tb{background:light-dark(rgba(244,243,238,.82),rgba(12,13,14,.8));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--rb-b)}
+body.rb .mn a:not(.mn-b){position:relative;text-decoration:none}
+body.rb .mn a:not(.mn-b)::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--act);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--rb-e)}
+body.rb .mn a:not(.mn-b):hover::after{transform:scaleX(1)}
+body.rb .tb-in{border-radius:6px}
+
+/* secțiunile: linie, număr, titlu greu */
+body.rb :is(.stz,.stg,.az1,.jdh,.dto,.fz,.fs){padding:0;margin:104px 0 0;background:none}
+body.rb .stz{margin-top:64px}
+body.rb .sh,body.rb .stz h2{border:0;border-top:1px solid var(--rb-b);padding:18px 0 0;margin:0 0 32px;min-height:0;align-items:flex-end}
+body.rb :is(.sh h2,.stz h2,.dto h2){font:600 44px/48px "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.045em}
+body.rb :is(.sh h2,.stz h2,.dto h2)::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);display:block;flex-basis:100%;margin-bottom:22px;font:400 13px/16px var(--rb-m);letter-spacing:.02em;color:var(--act)}
+body.rb .stz h2 span{font:400 13px/24px var(--rb-m);letter-spacing:0}
+body.rb .sh>a{font:400 13px/24px var(--rb-m);color:var(--ink)}
+body.rb .sh>a::after{content:" →";display:inline-block;margin-left:6px;color:var(--act);transition:transform .3s var(--rb-e)}
+body.rb .sh>a:hover{text-decoration:none;color:var(--act)}
+body.rb .sh>a:hover::after{transform:translateX(5px)}
+body.rb :is(.stg-e,.stg-a){font:400 12px/20px var(--rb-m)}
+body.rb .stg-e{border-radius:3px;padding:2px 8px;background:none;box-shadow:inset 0 0 0 1px var(--rb-b)}
+
+/* grile lipite: celulele împart aceeași linie */
+body.rb :is(.stz-l,.stg-3,.az-lat,.cep-2){gap:1px;background:var(--rb-b);border:1px solid var(--rb-b);border-radius:var(--rb-r);overflow:hidden}
+body.rb .az-lat{display:grid}
+body.rb :is(.stz-l a,.stg-k,.gv,.lch,.rcf,.cep-w){background:var(--rb-c);border-radius:0;transition:background-color .25s}
+body.rb .stz-l a{padding:26px 28px 30px}
+body.rb .stz-l a+a:before{display:none}
+body.rb .stz-l b{font-size:44px;line-height:48px;letter-spacing:-.05em}
+body.rb .stz-l a>span{margin-top:10px;font-size:15px;line-height:22px}
+body.rb :is(.stz-l a,.gv):hover{background:var(--rb-h)}
+body.rb :is(.stg-k,.gv){padding:24px 28px 30px}
+body.rb :is(.lch,.rcf){padding:24px 28px 26px;min-height:0}
+body.rb .az1 .cep-w,body.rb .cep-w{padding:24px 28px 28px}
+body.rb :is(.stg-3 h3,.lch h2,.rcf h2,.cep-w h2,.cep-w h3){font:400 13px/18px var(--rb-m);letter-spacing:0;color:var(--dim);margin-bottom:16px}
+/* blocul crem: prima cifră a zilei, ca pe paginile noastre de Instagram */
+body.rb .stz-l :is(a:first-child:not([hidden]),a[hidden]:first-child+a){background:var(--rb-crem);color:#111214}
+body.rb .stz-l :is(a:first-child:not([hidden]),a[hidden]:first-child+a)>span{color:#55575a}
+body.rb .stz-l :is(a:first-child:not([hidden]),a[hidden]:first-child+a):hover{background:#fff}
+
+body.rb .stg-t h3{font-size:40px;line-height:46px;letter-spacing:-.04em}
+body.rb .stg-i{font:400 13px/20px var(--rb-m)}
+body.rb .jdh .fs-fo{display:none}
+body.rb .jdh-c{background:var(--rb-c);border:1px solid var(--rb-b);border-radius:var(--rb-r);padding:28px 30px}
+body.rb .dto-c{border-radius:var(--rb-r);border:1px solid var(--rb-b);padding:36px 40px 30px}
+body.rb .fs-c{background:var(--rb-c);border:1px solid var(--rb-b);border-radius:var(--rb-r);padding:36px 40px}
+body.rb .ac-fisa{border-radius:12px;border:1px solid light-dark(rgba(0,0,0,.12),rgba(255,255,255,.16));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:light-dark(rgba(255,255,255,.9),rgba(14,15,16,.74))}
+body.rb .pj-e{font:400 13px/20px var(--rb-m)}
+
+/* imagini și piese mici */
+body.rb .az1 .fo{border-radius:var(--rb-r);overflow:hidden}
+body.rb .az-l img{border-radius:6px}
+body.rb .az-l .fo img{border-radius:0;transition:transform .9s var(--rb-e)}
+body.rb .az-l li:hover .fo img{transform:scale(1.03)}
+body.rb .az-l li a{transition:color .2s}
+body.rb .az-l li:hover a{color:var(--act)}
+body.rb .fz-foaie{border-radius:var(--rb-r);background:var(--rb-crem)}
+body.rb .fz-o li{border-radius:var(--rb-r)}
+body.rb .cep-f button{border-radius:6px}
+
+/* butoane: colț mic, apăsare scurtă */
+body.rb main :is(button,select):not(.adn *){border-radius:6px;transition:transform .2s var(--rb-e),background-color .2s,border-color .2s,color .2s}
+body.rb main button:active{transform:scale(.97);transition-duration:.08s}
+body.rb .ac-cauta{border-radius:10px;transition:box-shadow .3s var(--rb-e)}
+body.rb .ac-cauta:hover{box-shadow:0 0 0 4px color-mix(in srgb,var(--act) 45%,transparent)}
+body.rb .ac-cauta>span:last-child{border-radius:6px}
+body.rb .ac-ex a{border-radius:4px;font:400 13px/20px var(--rb-m);transition:border-color .2s,color .2s}
+body.rb .ac-ex a:hover{border-color:var(--act);color:var(--act)}
+body.rb .note{font-size:13px;line-height:20px}
+body.rb .ac-cr{margin-top:96px;padding-top:18px;border-top:1px solid var(--rb-b)}
+body.rb ::selection{background:var(--act);color:#0c0d0e}
+
+/* apariția la derulare: scurtă, fără ceață */
+body.rb .rb-a{opacity:0;transform:translateY(18px)}
+body.rb .rb-a.rb-in{opacity:1;transform:none;transition:opacity .55s var(--rb-e),transform .7s var(--rb-e);}
+@media(prefers-reduced-motion:reduce){body.rb .rb-a{opacity:1;transform:none}body.rb *{transition-duration:.01s!important}}
+
+@media(max-width:900px){
+ body.rb :is(.stz,.stg,.az1,.jdh,.dto,.fz,.fs){margin-top:72px}
+ body.rb .stz{margin-top:40px}
+ body.rb :is(.sh h2,.stz h2,.dto h2){font-size:32px;line-height:36px}
+ body.rb :is(.sh h2,.stz h2,.dto h2)::before{margin-bottom:14px}
+ body.rb .stz-l{grid-template-columns:minmax(0,1fr)}
+ body.rb .stz-l a{padding:20px 20px 22px}
+ body.rb .stz-l b{font-size:34px;line-height:40px}
+ body.rb .stg-t h3{font-size:28px;line-height:34px}
+ body.rb :is(.stg-k,.gv,.lch,.rcf,.cep-w,.az1 .cep-w){padding:20px 20px 22px}
+ body.rb .jdh-c,body.rb .fs-c{padding:22px 20px}
+ body.rb .dto-c{padding:24px 20px 22px}
+}
+
+/* ================= așezarea nouă (reboot.js mută piesele) ================= */
+body.rb-nou .rb-w{max-width:var(--mw);margin:auto;padding:0 48px;box-sizing:content-box}
+body.rb-nou .rb-w .ax-in{max-width:none!important;padding:0;display:block}
+body.rb-nou :is(.rb-fata,.rb-bani,.rb-parl){margin:104px 0 0}
+body.rb-nou :is(.rb-fata,.rb-bani,.rb-parl) :is(.stg,.dto,.cep){margin:0}
+
+/* bara zilei: urcă peste fotografia de sus */
+body.rb-nou .ac-h{padding-bottom:96px}
+body.rb-nou .stz{margin-top:-84px;position:relative;z-index:2}
+body.rb-nou .stz h2{border:0;padding:0;margin:0 0 12px;font:400 13px/20px var(--rb-m);letter-spacing:0;color:var(--ink)}
+body.rb-nou .stz h2::before{display:none}
+body.rb-nou .stz h2 span{color:var(--dim)}
+body.rb-nou .stz-l{box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+
+/* prima pagină: știri | Guvern */
+body.rb-nou .rb-fata{margin-top:88px}
+body.rb-nou .rb-2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start}
+body.rb-nou .rb-gv{position:sticky;top:88px}
+body.rb-nou .rb-gv .fs-fo{display:none}
+body.rb-nou .rb-gv .stg-t{margin-bottom:24px}
+body.rb-nou .rb-gv .stg-t h3{font-size:26px;line-height:32px;letter-spacing:-.03em;max-width:none}
+body.rb-nou .rb-gv .stg-3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+body.rb-nou .rb-gv .stg-o{grid-column:1/-1}
+body.rb-nou .rb-gv :is(.stg-k,.gv){padding:20px 20px 22px}
+body.rb-nou .rb-gv .stg-j{margin-top:28px}
+body.rb-nou .rb-gv .stg-reg{grid-template-columns:minmax(0,1fr);columns:1}
+body.rb-nou .rb-gv .sh{flex-wrap:wrap}
+body.rb-nou .rb-gv .sh .stg-a{flex-basis:100%;margin:0;text-align:left}
+body.rb-nou .rb-st .az-p a{font-size:34px;line-height:40px;letter-spacing:-.035em}
+
+/* banii */
+body.rb-nou .rb-b{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px;align-items:stretch}
+body.rb-nou .rb-bl .lch{height:100%;box-sizing:border-box;border:1px solid var(--rb-b);border-radius:var(--rb-r)}
+body.rb-nou .rb-br{display:grid;gap:16px;align-content:start}
+body.rb-nou .rb-br .dto h2{font:600 26px/32px "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.03em}
+body.rb-nou .rb-br .dto h2::before{display:none}
+body.rb-nou .rb-br .dto-c{padding:28px 30px 24px;gap:10px 28px}
+body.rb-nou .rb-br .rcf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;border:1px solid var(--rb-b);border-radius:var(--rb-r);padding:22px 28px 18px}
+body.rb-nou .rb-br .rcf h2{grid-column:1/-1}
+body.rb-nou .rb-br .rcf a{border:0;padding:0 0 4px}
+body.rb-nou .rb-br .rcf a+a{border-left:1px solid var(--rb-b);padding-left:28px;margin-left:-14px}
+
+@media(max-width:1000px){
+ body.rb-nou .rb-w{padding:0 16px;box-sizing:border-box}
+ body.rb-nou :is(.rb-fata,.rb-bani,.rb-parl){margin-top:72px}
+ body.rb-nou .rb-2,body.rb-nou .rb-b{grid-template-columns:minmax(0,1fr);gap:16px}
+ body.rb-nou .rb-2{gap:72px}
+ body.rb-nou .rb-gv{position:static}
+ body.rb-nou .stz{margin-top:-40px}
+ body.rb-nou .ac-h{padding-bottom:56px}
+ body.rb-nou .rb-br .rcf{grid-template-columns:minmax(0,1fr)}
+ body.rb-nou .rb-br .rcf a+a{border-left:0;border-top:1px solid var(--rb-b);padding:12px 0 4px;margin:8px 0 0}
+ body.rb-nou .rb-st .az-p a{font-size:26px;line-height:32px}
+}
+
+body.rb-nou .rb-gv .stg-v{flex-wrap:wrap;justify-content:center;gap:0 10px}
+body.rb-nou .rb-gv .sh{align-items:center;gap:6px 12px}
+body.rb-nou .rb-gv .sh h2{flex-basis:100%}
+body.rb-nou .rb-gv .sh .stg-a{flex-basis:auto;margin-left:auto}
+body.rb-nou .rb-br .dto-c{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+body.rb-nou .rb-br .dto-a{flex-wrap:wrap;gap:2px 12px}
+@media(max-width:1000px){body.rb-nou .rb-br .dto-c{grid-template-columns:minmax(0,1fr)}}
+
+/* ================= fără gol sub știri + mai mult caracter ================= */
+body.rb-nou .rb-st li:nth-child(n){display:grid}
+body.rb-nou .rb-st li.az-p{display:block}
+body.rb-nou :is(.rb-st,.rb-gv){position:sticky;top:88px;align-self:start}
+body.rb-nou .rb-linie{margin-top:40px;padding-top:26px;border-top:1px solid var(--rb-b)}
+body.rb-nou .rb-linie .stg-j{margin:0;padding:0;border:0}
+body.rb-nou .rb-linie .stg-h{margin-top:14px}
+body.rb-nou .rb-gv .stg-3{margin-bottom:0}
+
+/* numărul secțiunii: mare, cu literă de mașină de scris, doar contur */
+body.rb-nou :is(.sh h2)::before{display:inline-block;flex-basis:auto;margin:0 18px 0 0;font:400 44px/48px "Cutive Mono",var(--rb-m);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px var(--act);vertical-align:baseline}
+body.rb-nou .sh{padding-top:26px}
+
+/* știrea mare, ca o copertă de revistă */
+body.rb-nou .rb-st li.az-p{position:relative;padding:0;border:0;margin-bottom:6px;border-radius:var(--rb-r);overflow:hidden}
+body.rb-nou .rb-st li.az-p .fo{aspect-ratio:16/11;border-radius:0}
+body.rb-nou .rb-st li.az-p .fo span{left:auto;right:14px;top:14px;bottom:auto;font:400 11px/18px var(--rb-m);border-radius:3px}
+body.rb-nou .rb-st li.az-p>div:last-child{position:absolute;inset:auto 0 0 0;padding:120px 30px 26px;background:linear-gradient(transparent,rgba(6,7,8,.62) 42%,rgba(6,7,8,.94));color:#f6f6f2;pointer-events:none}
+body.rb-nou .rb-st li.az-p button{font-size:36px;line-height:41px;letter-spacing:-.04em;color:#f6f6f2;pointer-events:auto}
+body.rb-nou .rb-st li.az-p .rs-b{color:#c9cbc8;font:400 13px/20px var(--rb-m)}
+body.rb-nou .rb-st li.az-p:hover button{text-decoration:none;color:#fff}
+body.rb-nou .rb-st li.az-p::after{content:"";position:absolute;left:30px;bottom:0;width:64px;height:4px;background:var(--act);transform-origin:left;transform:scaleX(.5);transition:transform .5s var(--rb-e)}
+body.rb-nou .rb-st li.az-p:hover::after{transform:scaleX(1.6)}
+body.rb-nou .rb-st li:not(.az-p) button{font-size:19px;line-height:26px}
+body.rb-nou .rb-st li:not(.az-p):hover button{text-decoration:none}
+body.rb-nou .rb-st li .rs-b{font:400 12px/18px var(--rb-m)}
+
+/* banda de titluri */
+body.rb-nou .rb-banda{margin:40px 0 0;border-block:1px solid var(--rb-b);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+body.rb-nou .rb-curge{display:flex;width:max-content;animation:rb-curge var(--rb-d,70s) linear infinite}
+body.rb-nou .rb-banda:hover .rb-curge{animation-play-state:paused}
+body.rb-nou .rb-curge>div{display:flex;flex:none}
+body.rb-nou .rb-curge span{flex:none;padding:13px 0;font:400 13px/20px var(--rb-m);color:var(--dim);white-space:nowrap}
+body.rb-nou .rb-curge span::before{content:"";display:inline-block;width:7px;height:7px;margin:0 22px 1px 26px;background:var(--act)}
+@keyframes rb-curge{to{transform:translateX(-50%)}}
+body.rb-nou .rb-fata{margin-top:64px}
+
+/* lumina de sub mouse */
+body.rb-nou :is(.stg-k,.gv,.lch,.rcf,.cep-w,.jdh-c,.fs-c,.stz-l a,.dto-c):hover{background-image:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--act) 13%,transparent),transparent 65%)}
+body.rb-nou .dto-c:hover{background-image:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(240,162,102,.12),transparent 65%)}
+@media(prefers-reduced-motion:reduce){body.rb-nou .rb-curge{animation:none}}
+@media(max-width:1000px){
+ body.rb-nou :is(.rb-st,.rb-gv){position:static}
+ body.rb-nou :is(.sh h2)::before{font-size:32px;line-height:36px;margin-right:12px}
+ body.rb-nou .rb-st li.az-p .fo{aspect-ratio:4/5}
+ body.rb-nou .rb-st li.az-p>div:last-child{padding:90px 18px 20px}
+ body.rb-nou .rb-st li.az-p button{font-size:25px;line-height:30px}
+ body.rb-nou .rb-st li.az-p::after{left:18px}
+ body.rb-nou .rb-banda{margin-top:24px}
+ body.rb-nou .rb-fata{margin-top:48px}
+}
+body.rb-nou .rb-linie{grid-column:1/-1;margin-top:0}
+/* coloanele fixe au cutia lor, ca să nu alunece peste linia tensiunii de dedesubt */
+body.rb-nou .rb-linie{margin-top:40px}
+
+/* ================= celelalte pagini: același limbaj ca pe prima ================= */
+body.rb [data-v]:not(#acasa){counter-reset:sec}
+
+/* meniul paginii: etichete mono, linia verde sub pagina curentă */
+body.rb .file{border-bottom:1px solid var(--rb-b)}
+body.rb .file .in{padding-top:8px;gap:0 28px}
+body.rb .sfile .in{border-bottom:0;gap:0 28px}
+body.rb :is(.file,.sfile) a{position:relative;font:400 13px/20px var(--rb-m);letter-spacing:0;padding:10px 0 12px;background:none;transition:color .2s}
+body.rb :is(.file,.sfile) a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--act);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--rb-e)}
+body.rb :is(.file,.sfile) a:hover{color:var(--ink)}
+body.rb :is(.file,.sfile) a:is(:hover,[aria-current])::after{transform:scaleX(1)}
+body.rb :is(.file,.sfile) a[aria-current]{color:var(--ink);font-weight:400;background:none}
+body.rb .sfile a::after{background:var(--ink)}
+
+/* titlul paginii */
+body.rb [data-v]:not(.nou,#acasa) .band h1{font-size:clamp(40px,4.4vw,60px);line-height:1.04;font-weight:600;letter-spacing:-.05em;text-wrap:balance}
+body.rb .nou .band .in>h1{display:flex;align-items:center;gap:12px;font:400 13px/20px var(--rb-m);letter-spacing:0;color:var(--act)}
+body.rb .nou .band .in>h1::before{content:"";width:8px;height:8px;background:var(--act);flex:none}
+body.rb .nou .nu-r strong{font-weight:600;letter-spacing:-.05em}
+body.rb [data-v]:not(#acasa) .band .in>p.big{text-wrap:pretty}
+
+/* secțiunile din pagină: linie, număr în contur, titlu greu */
+body.rb [data-v]:not(.nou,#acasa) .band+.band>.in{border-top:1px solid var(--rb-b);padding-top:28px}
+body.rb [data-v]:not(.nou,#acasa) .band>.in>h2{font:600 34px/40px "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.04em;text-wrap:balance}
+body.rb [data-v]:not(.nou,#acasa) .band>.in>h2::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);display:inline-block;margin-right:16px;font:400 34px/40px "Cutive Mono",var(--rb-m);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px var(--act)}
+body.rb .nou .band h2{font-weight:600;letter-spacing:-.03em}
+
+/* filtre, linkuri de la final, note */
+body.rb [data-v]:not(#acasa) .fil button,body.rb [data-v]:not(#acasa) .fil button:hover{font:400 13px/20px var(--rb-m)!important;letter-spacing:0}
+body.rb [data-v]:not(#acasa) .fil .pil{background:linear-gradient(var(--act),var(--act)) 0 100%/100% 2px no-repeat!important}
+body.rb [data-v]:not(#acasa) .leg2{margin-top:64px;padding-top:20px;border-top:1px solid var(--rb-b);gap:10px 32px}
+body.rb [data-v]:not(#acasa) .band .in .leg2 b{font:400 12px/20px var(--rb-m);color:var(--dim)}
+body.rb [data-v]:not(#acasa) .band .in .leg2 a{font:400 13px/20px var(--rb-m);text-decoration:none;color:var(--ink);transition:color .2s}
+body.rb [data-v]:not(#acasa) .band .in .leg2 a::after{content:" →";display:inline-block;margin-left:6px;color:var(--act);transition:transform .3s var(--rb-e)}
+body.rb [data-v]:not(#acasa) .band .in .leg2 a:hover{color:var(--act)}
+body.rb [data-v]:not(#acasa) .band .in .leg2 a:hover::after{transform:translateX(5px)}
+body.rb [data-v]:not(#acasa) .band .in details.sl>summary{font:400 13px/20px var(--rb-m)}
+body.rb [data-v]:not(#acasa) .band .in :is(p.ai1,p.ai1 a){font-size:13px;line-height:20px}
+
+/* carduri, imagini, câmpuri */
+body.rb :is(article.er,.cit-d,.sc3,.ep-d,.is-c,.is-f,.id-q,.fi-r,.lac,.ec-do){border-radius:var(--rb-r)}
+body.rb :is(.cit-d,.sc3,.ep-d,.is-c,.id-q,.ec-do){box-shadow:inset 0 0 0 1px var(--rb-b)}
+body.rb [data-v]:not(#acasa) .fo{border-radius:var(--rb-r)}
+body.rb main input:not([type=range],[type=checkbox],[type=radio]){border-radius:6px}
+body.rb .ec-4{gap:1px;background:var(--rb-b);border:1px solid var(--rb-b);border-radius:var(--rb-r);overflow:hidden}
+body.rb .ec-4>*{background:var(--rb-c);border-radius:0;transition:background-color .25s}
+body.rb .ec-4>a:hover{background:var(--rb-h)}
+
+/* pagina apare lin când o deschizi */
+@keyframes rb-vin{from{opacity:0;transform:translateY(16px)}}
+body.rb [data-v]:not(#acasa):not([hidden])>:is(.file,.sfile){animation:rb-vin .45s var(--rb-e) backwards}
+body.rb [data-v]:not(#acasa):not([hidden])>.band{animation:rb-vin .6s var(--rb-e) backwards .08s}
+body.rb [data-v]:not(#acasa):not([hidden])>.band~.band{animation-delay:.16s}
+body.rb [data-v]:not(#acasa):not([hidden])>.band~.band~.band{animation-delay:.24s}
+@media(prefers-reduced-motion:reduce){body.rb [data-v]>*{animation:none!important}}
+@media(max-width:900px){
+ body.rb [data-v]:not(.nou,#acasa) .band>.in>h2{font-size:26px;line-height:32px}
+ body.rb [data-v]:not(.nou,#acasa) .band>.in>h2::before{font-size:26px;line-height:32px;margin-right:10px}
+ body.rb :is(.file,.sfile) .in{gap:0 22px}
+}
+/* eticheta paginii: pătratul e fundal, nu element separat (titlul nu e mereu flex) */
+body.rb .nou .band .in>h1{display:block;padding-left:20px;background:linear-gradient(var(--act),var(--act)) 0 50%/8px 8px no-repeat;font-size:14px}
+body.rb .nou .band .in>h1::before{content:none}
