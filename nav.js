@@ -23,6 +23,7 @@ window.NAV=[
  ['Filosofie politică','Cinci întrebări și cine a răspuns la ele.',[['idei','Filosofie politică','idei politice stânga dreapta burke paine bobbio montesquieu hobbes locke rousseau beccaria mill']]],
  ['Alegeri','Toate votările din 1864 încoace.',[['alegeri','Toate alegerile din România','istoria alegerilor rezultate prezidențiale parlamentare locale referendum prezență la vot'],['exitpoll','Exit-polluri','alegeri sondaje']]],
  ['Parlamentul în cifre','Vârste, prezență și puterea reală a partidelor.',[['cifre','Parlamentul în cifre'],['putere','Puterea partidelor','matematica puterii banzhaf prag']]],
+ ['Laboratorul','Modelele noastre și notele lor.',[['laborator','Laboratorul','ai inteligență artificială model algoritm examen note joc ghicește votul']]],
  ['În 3D','464 de figurine care se așază după partid sau vot.',[['hemi3d','Parlamentul în 3D']]]]},
 {id:'ajutor',t:'Am o problemă',alt:'rezolvă o problemă ajutor practic',big:'Alege ce ți s-a întâmplat și vezi ce ai de făcut.',c:[
  ['Situația ta','Alegi ce ți s-a întâmplat și vezi ce ai de făcut.',[['ajutor','Situația ta']]],

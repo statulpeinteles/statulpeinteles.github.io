@@ -351,3 +351,48 @@ body.rb .fz-w{font:400 12px/20px var(--rb-m)}
 body.rb .fz-foaie #fz-n{font:600 124px/1 "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.06em;margin:6px 0 0}
 body.rb .fz-a b{margin-right:0}
 @media(max-width:1000px){body.rb .fz-foaie #fz-n{font-size:80px}}
+
+/* ================= linia tensiunii, ca un grafic adevărat ================= */
+body.rb-nou .rb-linie{padding:26px 28px 22px;border:1px solid var(--rb-b);border-radius:var(--rb-r);background:var(--rb-c)}
+body.rb-nou .rb-linie .stg-q{display:flex;align-items:center;gap:12px;min-height:24px;font:400 13px/20px var(--rb-m);color:var(--ink)}
+body.rb-nou .rb-linie .stg-q::before{content:"";flex:none;width:8px;height:8px;background:light-dark(#b2580f,#e8924a)}
+body.rb-nou .rb-linie .stg-f{height:176px;margin-top:18px;border-bottom:1px solid var(--rb-b);background:repeating-linear-gradient(to bottom,transparent 0 43px,color-mix(in srgb,var(--ink) 6%,transparent) 43px 44px)}
+body.rb-nou .rb-linie .stg-f .sub{fill:url(#rb-tg)}
+body.rb-nou .rb-linie .stg-f .lin{stroke-width:2;stroke-linecap:round}
+body.rb-nou .rb-linie .stg-f svg{clip-path:inset(0 100% 0 0)}
+body.rb-nou .rb-linie .stg-f.rb-vazut svg{clip-path:inset(0 0 0 0);transition:clip-path 1.6s var(--rb-e)}
+body.rb-nou .rb-linie #stg-w{opacity:0}
+body.rb-nou .rb-linie .rb-vazut #stg-w{opacity:1;transition:opacity .5s 1.1s}
+body.rb-nou .rb-linie #stg-w i{width:9px;height:9px;border-radius:0;rotate:45deg;border:2px solid var(--rb-c)}
+body.rb-nou .rb-zile{position:absolute;inset:0;pointer-events:none}
+body.rb-nou .rb-zile i{position:absolute;top:0;bottom:0;padding:2px 0 0 6px;border-left:1px dashed color-mix(in srgb,var(--ink) 13%,transparent);font:400 11px/14px var(--rb-m);font-style:normal;color:var(--dim)}
+/* punctul: linie verticală prin el și puls cât arată „acum” */
+body.rb-nou .rb-linie .stg-p{width:13px;height:13px;background:var(--ink);border:3px solid var(--rb-c);box-shadow:0 0 0 1px var(--ink);transition:left .12s linear,top .12s linear}
+body.rb-nou .rb-linie .stg-p::before{content:"";position:absolute;left:50%;top:-400px;height:800px;border-left:1px solid color-mix(in srgb,var(--ink) 35%,transparent);z-index:-1}
+body.rb-nou .rb-linie .stg-f{overflow:clip;overflow-clip-margin:10px}
+body.rb-nou .rb-linie .stg-p::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:1px solid light-dark(#b2580f,#e8924a);animation:rb-puls 2.2s ease-out infinite}
+@keyframes rb-puls{from{transform:scale(1);opacity:.9}to{transform:scale(3.4);opacity:0}}
+body.rb-nou .rb-linie .stg-z{display:flex;justify-content:space-between;margin-top:10px;font:400 12px/18px var(--rb-m);color:var(--dim)}
+body.rb-nou .rb-linie .stg-z span:last-child{color:light-dark(#b2580f,#e8924a)}
+body.rb-nou .rb-linie+*{margin-top:0}
+body.rb-nou .rb-linie .stg-h{margin-top:16px;padding-top:14px;border-top:1px solid var(--rb-b);font-size:15px}
+body.rb-nou .rb-linie .stg-h summary{font:400 13px/20px var(--rb-m)}
+@media(prefers-reduced-motion:reduce){body.rb-nou .rb-linie .stg-f svg{clip-path:none}body.rb-nou .rb-linie .stg-p::after{animation:none}body.rb-nou .rb-linie #stg-w{opacity:1}}
+@media(max-width:1000px){body.rb-nou .rb-linie{padding:18px 16px 16px}body.rb-nou .rb-linie .stg-f{height:140px}}
+body.rb-nou .rb-linie .stg-f{background:none}
+
+/* ================= semnul de „viu” de lângă știri ================= */
+body.rb .rb-viu{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:9px;font:400 12px/18px var(--rb-m);color:var(--dim);white-space:nowrap}
+body.rb .rb-viu[hidden]{display:none}
+body.rb .rb-viu::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--act);box-shadow:0 0 0 0 color-mix(in srgb,var(--act) 60%,transparent);animation:rb-bate 2.4s ease-out infinite}
+@keyframes rb-bate{70%,100%{box-shadow:0 0 0 7px transparent}}
+body.rb .rb-viu.nou{cursor:pointer;padding:7px 12px;border-radius:6px;background:var(--act);color:#0c0d0e;font-weight:500;transition:transform .2s var(--rb-e),filter .2s}
+body.rb .rb-viu.nou::before{background:#0c0d0e;animation:none}
+body.rb .rb-viu.nou::after{content:"→"}
+body.rb .rb-viu.nou:hover{filter:brightness(1.08)}
+body.rb .rb-viu.nou:active{transform:scale(.97)}
+body.rb .rb-viu:focus-visible{outline:2px solid var(--act);outline-offset:3px}
+body.rb-nou .rb-st .sh .rb-viu{margin-left:auto;margin-right:18px}
+body.rb #stiri .rb-viu{margin-top:10px}
+@media(prefers-reduced-motion:reduce){body.rb .rb-viu::before{animation:none}}
+@media(max-width:1000px){body.rb-nou .rb-st .sh .rb-viu{order:9;flex-basis:100%;margin:6px 0 0}}
