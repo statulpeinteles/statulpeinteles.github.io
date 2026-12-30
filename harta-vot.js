@@ -8,7 +8,8 @@ const pr=(a,b)=>Math.round(100*a/b)+'%',luna=d=>CIF.zi(d).replace(/^\d+ /,''),fa
 const egale=o=>{const[,a,b]=o.pa[0];return o.pa.filter(([,x,y])=>a/b-x/y<=.05).map(x=>x[0])},ca=o=>{const L=egale(o);return L.length>3?'cu mai multe grupuri':'ca '+(L.length>1?L.slice(0,-1).join(', ')+' și '+L.at(-1):L[0])};
 // Linkurile spre pagina veche, „Cine votează cu cine”, ajung aici
 if(location.hash=='#apropiati')history.replaceState(history.state,'','#hartavot');
-CIF.pagina('hartavot',['harta-oameni.json'],D=>{
+CIF.pagina('hartavot',['harta-oameni.json?f=2'],D=>{ // f crește când se schimbă forma datelor: browserul poate ține varianta veche
+  for(const d of Object.values(D)){d.pp??={};d.vt??={};for(const o of d.oameni)o.al??=[]}
   let c='Cameră',om=null,pa=null,O,I,K,Z=1,lat=0,svg,inel,tt;
   const buton=(cls,f,...x)=>{const l=h('li'),b=h('button',cls);b.type='button';b.append(...x);b.onclick=f;l.append(b);return l};
   function harta(){const w=$('hv-h').clientWidth;if(!w)return;lat=w;Z=Math.max(1,Math.min(1.9,W/w));const X=O.map(o=>o.x[0]),Y=O.map(o=>o.x[1]),x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y);
