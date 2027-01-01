@@ -3,8 +3,8 @@
 "plen": "2027-01-01T18:31+02:00",
 "comisii": "2027-01-01T18:31+02:00",
 "termene": "2027-01-01T18:31+02:00",
-"pareri": "2027-01-01T18:31+02:00",
-"senat": "2027-01-01T18:31+02:00"
+"pareri": "2027-01-02T00:52+02:00",
+"senat": "2027-01-02T00:52+02:00"
 },
 "plen": {
 "zile": [
@@ -1121,20 +1121,6 @@
 }
 ],
 "pareri": [
-{
-"nr": "B673/2026",
-"t": "Se modifică Ordonanța 42/2004 privind organizarea activității sanitar-veterinare și pentru siguranța alimentelor",
-"o": "Propunere legislativă pentru modificarea și completarea Ordonanței Guvernului nr.42/2004 privind organizarea activității sanitar-veterinare și pentru siguranța alimentelor",
-"data": "2027-01-01",
-"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28114&pos=0&NR=b673&AN=2026"
-},
-{
-"nr": "B674/2026",
-"t": "Instituirea unor măsuri tranzitorii privind exercitarea atribuțiilor arhitectului-șef, precum și pentru modificarea Legii nr.169/2026 privind Codul amenajării teritoriului, urbanismului și construcțiilor",
-"o": "Propunere legislativă pentru instituirea unor măsuri tranzitorii privind exercitarea atribuțiilor arhitectului-șef, precum și pentru modificarea Legii nr.169/2026 privind Codul amenajării teritoriului, urbanismului și construcțiilor",
-"data": "2027-01-01",
-"u": "https://www.senat.ro/Legis/Lista.aspx?cod=28115&pos=0&NR=b674&AN=2026"
-},
 {
 "nr": "B675/2026",
 "t": "Tratamentul egal al operatorilor economici în raporturile cu autoritățile publice și transparența activităților de control",
